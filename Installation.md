@@ -1,0 +1,55 @@
+## Local install
+
+You should use a local install for
+* trying out the software for the first time,
+* development, and
+* if you like, running a small-scale, non-high-risk operation without a public interface.
+
+### Dependencies
+
+The project depends on having Python (2.6+), pip, virtualenv, Git, PostgreSQL, and a blank PostgreSQL database setup on your local machine. See the following for install instructions:
+
+* [How to setup Git](https://help.github.com/articles/set-up-git)
+* [How to install Python, pip, and virtualenv on Linux](http://docs.python-guide.org/en/latest/starting/install/linux/)
+* [How to install Python, pip, and virtualenv on OS X](http://docs.python-guide.org/en/latest/starting/install/osx/)
+* [How to setup PostgreSQL on Linux](https://wiki.postgresql.org/wiki/Detailed_installation_guides#Any_UNIX-Like_Platform)
+ * [How to setup PostgreSQL on OS X](http://marcinkubala.wordpress.com/2013/11/11/postgresql-on-os-x-mavericks/)
+
+### Installing
+1. Install the dependencies above.
+
+2. Clone the repository:
+
+        $ git clone https://github.com/czlee/tabbycat.git
+
+2. Create a virtualenv in the project's root directory:
+
+        $ virtualenv venv
+
+3. Activate the virtualenv. Note that you'll need to activate the venv this way **each time** you want to run the project.
+
+        $ source venv/bin/activate
+
+3. Install the project's requirements. Note this requires an internet connection and can take some time:
+
+        $ pip install -r requirements.txt
+
+4. If on **OS X 10.9+** or using **XCode 5.1+**, installing psycopg2 may fail. In that case, run the following:
+
+        $ ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install -r requirements.txt
+
+5. Copy ```local_settings.example``` to ```local_settings.py``` and edit the settings on lines 20-29 to match your database setup and the details of your blank database.
+
+6. Sync and migrate the database:
+
+        $ python manage.py syncdb
+        $ python manage.py schemamigration debate --initial
+        $ python manage.py migrate debate
+
+7. Start the local server using:
+
+        $ foreman start
+
+8. Open the site up by visiting [http://0.0.0.0:5000/](http://0.0.0.0:5000/)
+
+Note that to resume running the server at a later date, you will need change to the project's directory and repeat **step 2** and **step 9** each time.
