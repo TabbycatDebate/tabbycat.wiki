@@ -7,3 +7,5 @@
 * [[Usage tracking]]
 * [[Public interface]]
 * [[Account types]]
+* [[Draw generation]]
+* [[Adjudicator allocation]]
