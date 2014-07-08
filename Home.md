@@ -6,7 +6,7 @@
 ### Feature and design notes
 * [[Usage tracking]]
 * [[Public interface]]
-* [[Account types]]
+* [[User accounts and interfaces]]
 * [[Data entry]]
 * [[Draw generation]]
 * [[Adjudicator allocation]]
