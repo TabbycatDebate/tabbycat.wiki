@@ -53,3 +53,5 @@ The project depends on having Python (2.6+), pip, virtualenv, Git, PostgreSQL, a
 8. Open the site up by visiting [http://0.0.0.0:5000/](http://0.0.0.0:5000/)
 
 Note that to resume running the server at a later date, you will need change to the project's directory and repeat **step 3** and **step 9** each time.
+
+Naturally, your database is probably currently empty, so proceed to [[setting up a tournament]].
