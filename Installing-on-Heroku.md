@@ -29,7 +29,7 @@ For Australs 2014, we found that the `hobby-basic` plan of Heroku Postgres didn'
 ## Custom domain name
 Your Heroku app will be at yourappname.herokuapp.com. You probably want it to be a subdomain of your tournament's website, like tab.australs2014.com or something like that. Instructions for this are [in the Heroku documentation](https://devcenter.heroku.com/articles/custom-domains). Basically there are two things to do:
 
-1. Add a DNS entry to your website, with record `CNAME`, name `tab` (or whatever you prefer) and target `yourappname.herokuapp.com`.
+1. Add a DNS entry to your website, with record `CNAME`, name `tab` (or whatever you prefer) and target `yourappname.herokuapp.com`. You'll need to figure out how to do this with your tournament website hosting service (which is probably not Heroku).
 
 2. Add a custom subdomain to Heroku, like this:
 
