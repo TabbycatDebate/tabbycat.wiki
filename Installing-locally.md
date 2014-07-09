@@ -38,11 +38,11 @@ The project depends on having Python (2.6+), pip, virtualenv, Git, PostgreSQL, a
 
     1. If on OS X 10.9+ or using XCode 5.1+, installing `psycopg2` may fail. In that case, run the following:
 
-                $ ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install -r requirements.txt
+            $ ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install -r requirements.txt
 
     2. Installing `pylibmc` might fail. In that case, install `libmemcached-dev` using
 
-                $ sudo apt-get install libmemcached-dev
+            $ sudo apt-get install libmemcached-dev
 
        and try again. (See [issue #33](https://github.com/czlee/tabbycat/issues/33) for more details.)
 
