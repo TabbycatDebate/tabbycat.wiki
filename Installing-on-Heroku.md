@@ -1,4 +1,17 @@
+## Quick start
+These commands can be used to deploy to Heroku, provided you have set up the [Heroku Toolbelt](https://devcenter.heroku.com/articles/getting-started-with-python#local-workstation-setup). Note that you don't need to [[install locally|Installing locally]] if you are just going to be running the tournament online.
 
+        $ heroku create
+        $ heroku ps:scale web=1
+        $ heroku config:set HEROKU=1
+        $ git push heroku master
+        $ heroku run python manage.py syncdb
+        $ heroku run python manage.py migrate
+        $ heroku addons:add memcachier
+        $ heroku addons:add pgbackups
+        $ heroku addons:add newrelic
+        $ heroku config:set NEW_RELIC_APP_NAME='Tabby Cats'
+        $ heroku open
 
 ## Add-ons
 At a minimum, we expect you to have the following add-ons, which are all (as of July 2014) free:
@@ -9,4 +22,4 @@ At a minimum, we expect you to have the following add-ons, which are all (as of 
 
 Strictly speaking, you don't *need* the last three for the system to work. Memcachier is the cache for the public interface, New Relic is a monitoring add-on, and PG Backups backs up the database. If you don't want to use the cache or monitoring, you'll need to change the source code so that it doesn't expect them. But they're free, so we recommend doing so.
 
-For Australs 2014, we found that the `hobby-basic` plan of Heroku Postgres didn't allow enough rows, so we upgraded to `hobby-dev`, which was enough (and costs a few dollars). At the end of the tournament, we had about 20,000 rows. For similar-sized tournaments, you'll probably find about the same. If you're not sure, you can always start at `hobby-basic`&mdash;just be prepared to upgrade during the tournament if you run close to capacity.
+For Australs 2014, we found that the `hobby-basic` plan of Heroku Postgres didn't allow enough rows, so we upgraded to `hobby-dev`, which was enough (and costs a few dollars). At the end of the tournament, we had about 20,000 rows. For similar-sized tournaments (84 teams, 8 prelim rounds), you'll probably find about the same. If you're not sure, you can always start at `hobby-basic`&mdash;just be prepared to [upgrade](https://devcenter.heroku.com/articles/upgrade-heroku-postgres-with-pgbackups) during the tournament if you run close to capacity.
