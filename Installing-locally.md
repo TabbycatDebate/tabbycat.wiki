@@ -34,9 +34,17 @@ The project depends on having Python (2.6+), pip, virtualenv, Git, PostgreSQL, a
 
         $ pip install -r requirements.txt
 
-4. If on **OS X 10.9+** or using **XCode 5.1+**, installing psycopg2 may fail. In that case, run the following:
+   *Known issues with requirements installation:*
 
-        $ ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install -r requirements.txt
+    1. If on OS X 10.9+ or using XCode 5.1+, installing `psycopg2` may fail. In that case, run the following:
+
+                $ ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install -r requirements.txt
+
+    2. Installing `pylibmc` might fail. In that case, install `libmemcached-dev` using
+
+                $ sudo apt-get install libmemcached-dev
+
+       and try again. (See [issue #33](https://github.com/czlee/tabbycat/issues/33) for more details.)
 
 5. Copy ```local_settings.example``` to ```local_settings.py``` and edit the settings on lines 20-29 to match your database setup and the details of your blank database.
 
@@ -52,6 +60,6 @@ The project depends on having Python (2.6+), pip, virtualenv, Git, PostgreSQL, a
 
 8. Open the site up by visiting [http://0.0.0.0:5000/](http://0.0.0.0:5000/)
 
-Note that to resume running the server at a later date, you will need change to the project's directory and repeat **step 3** and **step 9** each time.
+Note that to resume running the server at a later date, you will need change to the project's directory and repeat **step 3** and **step 8** each time.
 
 Naturally, your database is probably currently empty, so proceed to [[setting up a tournament]].
