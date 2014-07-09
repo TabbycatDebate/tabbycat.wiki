@@ -1,9 +1,9 @@
-## Local install
-
 You should use a local install for
 * trying out the software for the first time,
 * development, and
 * if you like, running a small-scale, non-high-risk operation without a public interface.
+
+We know that this works on Linux and OS X. We haven't tried Windows, though in principle there should be a way, possibly just not the same as the instructions we give below.
 
 ### Dependencies
 
