@@ -25,3 +25,12 @@ At a minimum, we expect you to have the following add-ons, which are all (as of 
 Strictly speaking, you don't *need* the last three for the system to work. Memcachier is the cache for the public interface, New Relic is a monitoring add-on, and PG Backups backs up the database. If you don't want to use the cache or monitoring, you'll need to change the source code so that it doesn't expect them. But they're free, so we recommend doing so.
 
 For Australs 2014, we found that the `hobby-basic` plan of Heroku Postgres didn't allow enough rows, so we upgraded to `hobby-dev`, which was enough (and costs a few dollars). At the end of the tournament, we had about 20,000 rows. For similar-sized tournaments (84 teams, 8 prelim rounds), you'll probably find about the same. If you're not sure, you can always start at `hobby-basic`&mdash;just be prepared to [upgrade](https://devcenter.heroku.com/articles/upgrade-heroku-postgres-with-pgbackups) during the tournament if you run close to capacity.
+
+## Custom domain name
+Your Heroku app will be at yourappname.herokuapp.com. You probably want it to be a subdomain of your tournament's website, like tab.australs2014.com or something like that. Instructions for this are [in the Heroku documentation](https://devcenter.heroku.com/articles/custom-domains). Basically there are two things to do:
+
+1. Add a DNS entry to your website, with record `CNAME`, name `tab` (or whatever you prefer) and target `yourappname.herokuapp.com`.
+
+2. Add a custom subdomain to Heroku, like this:
+
+        $ heroku domains:add tab.yourwebsite.com
