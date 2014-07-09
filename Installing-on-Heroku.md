@@ -1,3 +1,5 @@
+When running Tabbycat on the internet, we set it up on [Heroku](http://www.heroku.com/). The project is set up to be good to go on Heroku, and it works well for us, so if you'd like to run it online, we recommend that you do the same. Naturally, this requires you to have a Heroku account.
+
 ## Quick start
 These commands can be used to deploy to Heroku, provided you have set up the [Heroku Toolbelt](https://devcenter.heroku.com/articles/getting-started-with-python#local-workstation-setup). Note that you don't need to [[install locally|Installing locally]] if you are just going to be running the tournament online.
 
