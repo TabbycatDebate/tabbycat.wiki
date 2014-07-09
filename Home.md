@@ -1,5 +1,6 @@
 ### Practical stuff
-* [[Installation]]
+* [[Installing locally]]
+* [[Installing on Heroku]]
 * [[Setting up a tournament]]
 * [[Running a tournament]]
 
