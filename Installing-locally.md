@@ -13,7 +13,7 @@ The project depends on having Python (2.6+), pip, virtualenv, Git, PostgreSQL, a
 * [How to install Python, pip, and virtualenv on Linux](http://docs.python-guide.org/en/latest/starting/install/linux/)
 * [How to install Python, pip, and virtualenv on OS X](http://docs.python-guide.org/en/latest/starting/install/osx/)
 * [How to setup PostgreSQL on Linux](https://wiki.postgresql.org/wiki/Detailed_installation_guides#Any_UNIX-Like_Platform)
- * [How to setup PostgreSQL on OS X](http://marcinkubala.wordpress.com/2013/11/11/postgresql-on-os-x-mavericks/)
+* [How to setup PostgreSQL on OS X](http://marcinkubala.wordpress.com/2013/11/11/postgresql-on-os-x-mavericks/)
 
 ### Installing
 1. Install the dependencies above.
