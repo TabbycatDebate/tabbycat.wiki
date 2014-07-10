@@ -1,19 +1,27 @@
 When running Tabbycat on the internet, we set it up on [Heroku](http://www.heroku.com/). The project is set up to be good to go on Heroku, and it works well for us, so if you'd like to run it online, we recommend that you do the same. Naturally, this requires you to have a Heroku account.
 
 ## Quick start
-These commands can be used to deploy to Heroku, provided you have set up the [Heroku Toolbelt](https://devcenter.heroku.com/articles/getting-started-with-python#local-workstation-setup). Note that you don't need to [[install locally|Installing locally]] if you are just going to be running the tournament online.
+#### Forking the Git repository
+You first need to clone the Git repository to your computer, using
 
-        $ heroku create
-        $ heroku ps:scale web=1
-        $ heroku config:set HEROKU=1
-        $ git push heroku master
-        $ heroku run python manage.py syncdb
-        $ heroku run python manage.py migrate
-        $ heroku addons:add memcachier
-        $ heroku addons:add pgbackups
-        $ heroku addons:add newrelic
-        $ heroku config:set NEW_RELIC_APP_NAME='Tabby Cats'
-        $ heroku open
+    $ git clone https://github.com/czlee/tabbycat.git
+
+But before you do that&mdash;Tabbycat is still in a development state, so you might find yourself making some tweaks to the source code. So it might be worth forking the repository on GitHub, and then cloning your forked repository instead.
+
+#### Deploying to Heroku
+Once you've got a local copy of the git repository, these commands can be used to deploy to Heroku, provided you have set up the [Heroku Toolbelt](https://devcenter.heroku.com/articles/getting-started-with-python#local-workstation-setup). Note that you don't need to [[install locally|Installing locally]] if you are just going to be running the tournament online.
+
+    $ heroku create
+    $ heroku ps:scale web=1
+    $ heroku config:set HEROKU=1
+    $ git push heroku master
+    $ heroku run python manage.py syncdb
+    $ heroku run python manage.py migrate
+    $ heroku addons:add memcachier
+    $ heroku addons:add pgbackups
+    $ heroku addons:add newrelic
+    $ heroku config:set NEW_RELIC_APP_NAME='Tabby Cats'
+    $ heroku open
 
 ## Add-ons
 At a minimum, we expect you to have the following add-ons, which are all (as of July 2014) free:
