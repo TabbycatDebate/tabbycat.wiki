@@ -41,11 +41,11 @@ At present the `import_tournament` script does not work on Heroku. For now, if y
 
 5. Use [`pg:push`](https://devcenter.heroku.com/articles/heroku-postgresql#pg-push) to copy your local database to Heroku.
 
+        $ heroku pg:push YOUR_LOCAL_DATABASE_NAME YOUR_HEROKU_DATABASE_NAME --app YOUR_APP_NAME
+
     * `YOUR_LOCAL_DATABASE_NAME` is the name of your local database.
     * `YOUR_HEROKU_DATABASE_NAME` is the name of the Heroku database you just found in step 4.
     * `YOUR_APP_NAME` is the subdomain of your app at its Heroku URL.
-
-        $ heroku pg:push YOUR_LOCAL_DATABASE_NAME YOUR_HEROKU_DATABASE_NAME --app YOUR_APP_NAME
 
     You might need to add `PGUSER=username` to the beginning of the line (`PGUSER=username heroku...`) if the Postgres owner of the database isn't your normal account.
 
