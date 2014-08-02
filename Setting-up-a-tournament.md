@@ -7,7 +7,7 @@ For sufficiently small tournaments, you might just choose to edit the database v
 
 **Caution!** The Django administrative interface is very powerful, and naturally if you mess things up, you can insert potentially catastrophic inconsistencies into the database. When you're setting up a tournament for the first time, this is highly unlikely to happen, but it's worth keeping in mind.
 
-1. Open up your the admin area of your site by going to the URL with /admin/ on the end, ie [*http://0.0.0.0:5000/admin/*](http://0.0.0.0:5000/admin/).
+1. Open up your the admin area of your site by going to the URL with /admin/ on the end, _e.g._ if your URL root is 0.0.0.0:5000, then [http://0.0.0.0:5000/admin/](http://0.0.0.0:5000/admin/).
 2. Then click **Debate** in the sidebar.
 3. Create a new Tournament object, and input all of its rounds
 4. Create the Venues
