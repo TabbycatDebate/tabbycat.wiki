@@ -1,8 +1,11 @@
+Once you've got all the data imported, you're ready to go! This page outlines what you would do during the tournament.
+
 ## At the start of the tournament
 
 ### Last steps in configuration
 1. After importing all your data, log into the site as an admin, and go to the tournament configuration page by clicking **Config** at the top. Adjust the speaker ranges and interface options to your liking.
 2. Go to the /admin/ area to add any users that should have access to data-entry functions, but not the main tab backend. See [[User accounts and interfaces#adding accounts]] for information on how to do this.
+    * **Note.** The people you're adding accounts for should be physically present when you do this, so that they can enter their password.
 
 ### In the briefing
 
