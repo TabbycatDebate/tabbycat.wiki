@@ -33,7 +33,7 @@ At present the `import_tournament` script does not work on Heroku. For now, if y
 
 2. Use the `import_tournament` command, as above.
 
-3. Deploy to Heroku as per **Deploy to Heroku**, but skip running the lines with `manage.py` in them
+3. Deploy to Heroku as per [[Installing on Heroku]], but skip running the lines with `manage.py` in them.
 
 4. Find the name of your Heroku database (it will look something like `HEROKU_POSTGRESQL_NAVY_URL`) using:
 
