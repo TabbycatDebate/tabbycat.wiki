@@ -51,7 +51,7 @@ At present the `import_tournament` script does not work on Heroku. For now, if y
 
 ## Writing your own script
 
-If you find the `import_tournament` script requires too much modification, you might write your own script. You could _[import_tournament.py](https://github.com/czlee/tabbycat/blob/master/debate/management/commands/import_tournament.py)_ as an example, or there are also examples elsewhere in the _data_ directory.
+If you find the `import_tournament` script requires too much modification, you might write your own script. You could follow _[import_tournament.py](https://github.com/czlee/tabbycat/blob/master/debate/management/commands/import_tournament.py)_ as an example, or there are also examples elsewhere in the _data_ directory.
 
 If you add yours to _debate/management/commands_, then it must follow [Django's guidelines for custom management commands](https://docs.djangoproject.com/en/dev/howto/custom-management-commands/) and is run using `./manage.py`. If you add yours to the _data_ directory, then you just run it using `python`.
 
