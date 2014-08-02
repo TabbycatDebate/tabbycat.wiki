@@ -5,7 +5,7 @@ For obvious reasons, user logins are required to data entry and administrative f
 | Public    | The public         | Publicly available information. | Viewing things, and submitting new ballots/feedback if that function is enabled. |
 | Monkey    | Data entry helpers | Specialised data entry (ballots and feedback). | Entering and confirming ballots and feedback. |
 | Superuser | Adjudication core  | The Tabbycat admin interface. | Generating draws, editing ballots, feedback and adjudicator scores, checking in ballots and people.
-| Staff     | Tab director       | Everything above, plus the Django admin interface. | Editing the database directly. |
+| Staff     | Tab director       | The Tabbycat and Django admin interfaces. | Editing the database directly. |
 
 ### A word of advice
 If the adjudication core and tab directors will be helping with data entry, you should create a "monkey" account for them as well. These people will then have two accounts each: one with monkey access, which is used for data entry, and one with superuser access, which is used for everything else.
