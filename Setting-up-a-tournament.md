@@ -17,28 +17,42 @@ For sufficiently small tournaments, you might just choose to edit the database v
 
 ## The `import_tournament` command
 
+We've written a management command called `import_tournament` to help automate the tournament set-up. The script, however, is neither foolproof nor comprehensive, so you might find you need to modify things slightly if your tournament structure is different from ours. Be prepared to try this a few times to get it to work. Nonetheless, this is probably the fastest way to set up a tournament.
+
 1. Copy and rename the ```data/dummy``` folder
 2. See the CSV files in the new folder, and add/replace the data as per your tournament. Note that the institutions (*i.e.* first column) in the ```speakers.csv``` and ```adjudicators.csv``` files must match the institutions in the second columnof the ```institutions.csv``` file. And that all CSV files must end with a blank line.
 3. Use this command, replacing 'dummy' with your new folder's name:
 
         $ ./manage.py import_tournament dummy
 
-## Importing to a Heroku setup
+### Using `import_tournament` on a Heroku setup
 
-At present the ```import_tournament``` script does not work on Heroku. For now, if you want to automate the import process, do as follows:
+At present the `import_tournament` script does not work on Heroku. For now, if you want to automate the import process, do as follows:
 
 1. Install Tabbycat locally (if you haven't already).
 
 2. Use the `import_tournament` command, as above.
 
-3. Deploy to heroku as per **Deploy to Heroku**, but skip running the lines with ```manage.py``` in them
+3. Deploy to Heroku as per **Deploy to Heroku**, but skip running the lines with `manage.py` in them
 
-4. Find the name of your heroku database (it will look something like ```HEROKU_POSTGRESQL_NAVY_URL```) using:
+4. Find the name of your Heroku database (it will look something like `HEROKU_POSTGRESQL_NAVY_URL`) using:
 
         $ heroku pg:psql
 
-5. Use [```pg:push```](https://devcenter.heroku.com/articles/heroku-postgresql#pg-push) to copy your local database to Heroku. Note that your ```APP_NAME``` is the subdomain of your app at its heroku url.
+5. Use [`pg:push`](https://devcenter.heroku.com/articles/heroku-postgresql#pg-push) to copy your local database to Heroku.
 
-        $ heroku pg:push LOCAL_DATABASE_NAME HEROKU_DATABASE_NAME --app APP_NAME
+    * `YOUR_LOCAL_DATABASE_NAME` is the name of your local database.
+    * `YOUR_HEROKU_DATABASE_NAME` is the name of the Heroku database you just found in step 4.
+    * `YOUR_APP_NAME` is the subdomain of your app at its Heroku URL.
+
+        $ heroku pg:push YOUR_LOCAL_DATABASE_NAME YOUR_HEROKU_DATABASE_NAME --app YOUR_APP_NAME
 
     You might need to add `PGUSER=username` to the beginning of the line (`PGUSER=username heroku...`) if the Postgres owner of the database isn't your normal account.
+
+## Writing your own script
+
+If you find the `import_tournament` script requires too much modification, you might write your own script. You could _[import_tournament.py](https://github.com/czlee/tabbycat/blob/master/debate/management/commands/import_tournament.py)_ as an example, or there are also examples elsewhere in the _data_ directory.
+
+If you add yours to _debate/management/commands_, then it must follow [Django's guidelines for custom management commands](https://docs.djangoproject.com/en/dev/howto/custom-management-commands/) and is run using `./manage.py`. If you add yours to the _data_ directory, then you just run it using `python`.
+
+If you're familiar with Python and Django, this is less work than it sounds like, mainly because you don't have to foolproof the scripts so can code fast and loose. We recommend importing from CSV files and using Python's [csv module](https://docs.python.org/2/library/csv.html). But there is something of a learning curve—for example, you'll naturally have to familiarize yourself with the models in _[debate/models.py](https://github.com/czlee/tabbycat/blob/master/debate/models.py)_ to do this.
