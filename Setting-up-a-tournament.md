@@ -15,7 +15,7 @@ For sufficiently small tournaments, you might just choose to edit the database v
 6. Create the Teams, and input their speakers
 7. Create the Adjudicators, and input their conflicts
 
-## `import_tournament` command
+## The `import_tournament` command
 
 1. Copy and rename the ```data/dummy``` folder
 2. See the CSV files in the new folder, and add/replace the data as per your tournament. Note that the institutions (*i.e.* first column) in the ```speakers.csv``` and ```adjudicators.csv``` files must match the institutions in the second columnof the ```institutions.csv``` file. And that all CSV files must end with a blank line.
