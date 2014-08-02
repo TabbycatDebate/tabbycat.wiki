@@ -5,7 +5,7 @@ You should use a local install for
 
 We know that this works on Linux and OS X. We haven't tried Windows, though in principle there should be a way, possibly just not the same as the instructions we give below.
 
-### Dependencies
+## Dependencies
 
 The project depends on having Python (2.6+), pip, virtualenv, Git, PostgreSQL, and a blank PostgreSQL database setup on your local machine. See the following for install instructions:
 
@@ -15,7 +15,7 @@ The project depends on having Python (2.6+), pip, virtualenv, Git, PostgreSQL, a
 * [How to setup PostgreSQL on Linux](https://wiki.postgresql.org/wiki/Detailed_installation_guides#Any_UNIX-Like_Platform)
 * [How to setup PostgreSQL on OS X](http://marcinkubala.wordpress.com/2013/11/11/postgresql-on-os-x-mavericks/)
 
-### Installing
+## Installing
 1. Install the dependencies above.
 
 2. Clone the repository:
