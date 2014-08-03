@@ -1,4 +1,4 @@
-Once you've got Tabbycat installed, the next step is to import data for the tournament. We don't currently have a way of doing this from the web interface. There are a few ways to do it.
+Once you've got Tabbycat [[installed|Installing locally]], the next step is to import data for the tournament. We don't currently have a way of doing this from the web interface. There are a few ways to do it.
 
 **Technical note.** With any method, the objective is to create one `Tournament` object, and `Round`, `Venue`, `Institution`, `Team`, `Speaker`, `Adjudicator`, `AdjudicatorConflict` and `AdjudicatorInstitutionConflict` objects for each round, venue, and so on.
 
