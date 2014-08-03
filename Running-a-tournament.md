@@ -1,4 +1,4 @@
-Once you've got all the data imported, you're ready to go! This page outlines what you would do during the tournament.
+Once you've got all the [[data imported|Setting up a tournament]], you're ready to go! This page outlines what you would do during the tournament.
 
 ## At the start of the tournament
 
