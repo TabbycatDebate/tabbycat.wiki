@@ -1,5 +1,7 @@
 When running Tabbycat on the internet, we set it up on [Heroku](http://www.heroku.com/). The project is set up to be good to go on Heroku, and it works well for us, so if you'd like to run it online, we recommend that you do the same. Naturally, this requires you to have a Heroku account.
 
+If you're just trying Tabbycat out for the first time or don't need internet accessibility, you might consider [[installing locally]].
+
 ## Quick start
 #### Forking the Git repository
 You first need to clone the Git repository to your computer, using
