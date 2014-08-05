@@ -16,7 +16,7 @@ If you're using the online submissions feature, some things you should probably 
 * If people submit a result or feedback online, they should indicate that they have done so on the paper copy of their ballot.
 
 ## Running a round
-The menu is at the top of the page. In the admin interface, tournament-wide pages and frequently-used round-specified pages for the current round are on the left. Round-specific pages for all rounds are on the right.
+The menu is at the top of the page. In the admin interface, tournament-wide pages and frequently-used round-specific pages for the current round are on the left. Round-specific pages for all rounds are on the right.
 
 ![Tabbycat admin menu](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/tabbycat-admin-menu.PNG)
 
@@ -25,12 +25,16 @@ This is all done from an admin interface (*i.e.*, by the tab director or adjudic
 
 1. **Setting availability.** For each round, you need to set the venue, team and adjudicator availability. To do this, click the round on the right of the menu, then click **Venue Checkins**, **Adj Checkins** and **Team Checkins** in turn. On each page, edit the availability and click **Save changes**.
     * **Note.** You don't need to do Participant Checkins. That feature doesn't factor into the draw. It was implemented to replace the roll call with barcode scanning, which you may or may not like to use.
+
 2. **Generate the draw.** Go to the **Draw** page (at the top-left of the page). Follow the instructions to generate the draw.
     * **Note.** Tabbycat will show you a draft draw before you confirm it. In the draft draw, it'll show you details so that you can understand how it came up with the draw, pointing out pull-ups and conflict swaps and the like. This is for you to double-check. While there are some basic tests on the draw algorithm, it never hurts to sanity-check it again. But you can't actually modify the draw from the user interface, and we've never needed to. 
 
         If you *do* find something wrong with a draft draw, the only remedy is to edit the database directly. Needless to say, you should be very careful about doing this (and make a backup before trying).
+
 3. **Allocate adjudicators.** Click **Edit adjudicators** and allocate adjudicators. It's a good idea to save periodically, in case something goes wrong or you want to revert.
+
 4. **Release to public.** If you're using the public draw function, use the **Release to Public** button to publicly display the draw page.
+
 5. **Enter motions.** Enter the motion(s) for each round on the Motions page.
     * **Note.** Currently, this is mandatory. We eventually intend to make it optional, but this is low priority. If you'd like it to be optional, please get in touch with us and we'll accord it higher priority.
 
