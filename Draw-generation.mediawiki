@@ -79,7 +79,7 @@ There isn't currently any way to edit side allocations from the front end. To do
 
 You can do this from the Django admin interface, by going to the relevant team and adding a '''team position allocation''' entry.
 
-You can also do this by writing a script that creates <code>TeamPositionAllocation` objects and saves them. Have a look at data/utils/add_random_side_allocations.py for an example.
+You can also do this by writing a script that creates <code>TeamPositionAllocation</code> objects and saves them. Have a look at data/utils/add_random_side_allocations.py for an example.
 
 === Pairing method ===
 It's easiest to describe these by example, using a ten-team bracket:
