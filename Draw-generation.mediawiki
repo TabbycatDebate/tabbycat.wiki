@@ -77,7 +77,11 @@ There are three methods:
 ==== Pre-allocated sides ====
 There isn't currently any way to edit side allocations from the front end. To do so from the back end, you need to create one <code>TeamPositionAllocation</code> entry for each team in each round. All teams must have an allocation for every round.
 
-You can do this from the Django admin interface, by going to the relevant team and adding a '''team position allocation''' entry.
+You can do this from the Django admin interface, by going to the relevant team and adding a '''team position allocation''' entry. That is:
+# Click '''Admin''' on the bottom right of any page after logging into an account with [[User accounts and interfaces|superuser access]].
+# Next to '''Teams''', click '''Change'''.
+# Click on the name of the team you want to edit side allocations for.
+# Add or edit the entry or entries in the '''Team position allocations''' table at the bottom.
 
 You can also do this by writing a script that creates <code>TeamPositionAllocation</code> objects and saves them. Have a look at data/utils/add_random_side_allocations.py for an example.
 
