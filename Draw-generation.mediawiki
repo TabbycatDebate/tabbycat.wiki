@@ -1,3 +1,6 @@
+The draw generator is quite flexible. You can specify a number of settings to suit different tournaments' rules.
+
+:''See also: [[Team standings rules]]''
 
 == Options ==
 The options are on the '''Config''' page.
@@ -8,7 +11,17 @@ The options are on the '''Config''' page.
 ! Option !! Description !! Allowable values
 |-
 | '''Draw odd brackets''' || How to resolve odd brackets
-| <code>pullup_top</code><br /><code>pullup_bottom</code><br /><code>pullup_random</code><br />If not using allocated sides:<br /><code>intermediate</code><br /><code>intermediate_avoid_conflicts</code><br />If using allocated sides:<br /><code>intermediate1</code><br /><code>intermediate2</code>
+| <p><code>pullup_top</code><br />
+<code>pullup_bottom</code><br />
+<code>pullup_random</code></p>
+
+<p>If sides are <code>random</code> or <code>balanced</code>:<br />
+<code>intermediate</code><br />
+<code>intermediate_bubble_up_down</code></p>
+
+<p>If sides are <code>allocated</code>:<br />
+<code>intermediate1</code><br />
+<code>intermediate2</code></p>
 |-
 | '''Draw side allocations''' || How to allocate aff/neg
 | <code>random</code><br /><code>balance</code><br /><code>allocated</code>
@@ -23,14 +36,28 @@ The options are on the '''Config''' page.
 === Odd bracket resolution ===
 The '''draw odd brackets''' option specifies what you do when a bracket has an odd number of teams. (Obviously you have to do something, otherwise you can't pair off teams within the bracket.) There are two groups of methods: pull-up and intermediate bubbles.
 
+* '''Pull-up methods''' take one or more teams from the next bracket down, and move them into the odd bracket to fill the bracket.
+* '''Intermediate bubbles''' take the excess teams from the odd bracket and move them down into a new bubble, which sits between the odd bracket and the next one down (hence the name "intermediate"). It then takes one or more teams from the next bracket down and moves them to fill the new intermediate bubble.
+
+The exact mechanics depend on how sides are allocated.
+
+====When sides are not pre-allocated====
 '''Pull-up methods''' take a team from the next bracket down, and add them to the odd bracket to form an even bracket. You might pull up the top team from the next bracket, or the bottom team, or a randomly chosen team. These are specified with the strings <code>pullup_top</code>, <code>pullup_bottom</code> and <code>pullup_random</code> respectively.
 
-'''Intermediate bubbles''' take the bottom team from the odd bracket and match them against the top team from the next bracket, in what we call an "intermediate bubble". This bubble isn't part of any "normal" bracket—it sits ''between'' two brackets, hence the name "intermediate".
+'''Intermediate bubbles''' take the bottom team from the odd bracket and match them against the top team from the next bracket. An intermediate bubble always has two teams.
 
 The string <code>intermediate</code> specifies this method. But if you're using conflict avoidance, you will probably want to use <code>intermediate_avoid_conflicts</code> instead.
 
+The <code>intermediate_bubble_up_down</code> method uses the "bubble-up-bubble-down" rule to swap teams out of an intermediate bubble if there is a history or institution conflict. This is defined in the Australs constitution and is analogous to the "one-up-one-down" rule.
 
+{| style="border: 1px solid navy; background-color: aliceblue" |
+|-
+|'''Caution:''' Using <code>intermediate</code> with <code>one_up_one_down</code> does '''not''' imply <code>intermediate_bubble_up_down</code>. You must enable <code>intermediate_bubble_up_down</code> specifically.
+|}
 
+<table style="border: 1px solid navy; background-color: aliceblue" bgcolor=aliceblue><tr><td>'''Caution:''' Using <code>intermediate</code> <font face="times">with</font> <code>one_up_one_down</code> does '''not''' imply <code>intermediate_bubble_up_down</code>. You must enable <code>intermediate_bubble_up_down</code> specifically.</td></tr></table>
+
+====When sides are pre-allocated====
 Currently (as of 2014), most New Zealand tournaments use intermediate bubbles. Australs previously used pull-up from top, but used intermediate brackets at Otago 2014. Most American tournaments use pull-up from bottom.
 
 == Allocated sides ==
