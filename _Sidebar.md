@@ -12,4 +12,5 @@
 [[User accounts and interfaces]]<br />
 [[Data entry]]<br />
 [[Draw generation]]<br />
+[[Team standings rules]]<br />
 [[Adjudicator allocation]]
