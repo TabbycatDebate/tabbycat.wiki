@@ -20,7 +20,7 @@ New Zealand rules rank teams using the following priority:
 # Draw strength
 # Who-beat-whom, if exactly two teams are equal
 
-<p>Teams that are equal on both wins and speaker score are ordered randomly when generating a draw, but will just show as the same rank on the team standings page.</p>
+<p>Teams that are equal after all of the above are ordered randomly when generating a draw, but will just show as the same rank on the team standings page.</p>
 
 The '''who-beat-whom''' rule applies whenever there are exactly two teams left to sort, for example, if there are only two teams in a wins bracket, or if there are exactly two teams that have the same number of wins and total speaker score. In this case, rather than sorting according to the normal key, we first check for any debates between those two teams, and rank the team who has won more of them first. If this doesn't help, then we resume with the next key to sort by.
 
