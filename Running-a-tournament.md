@@ -23,7 +23,7 @@ The menu is at the top of the page. In the admin interface, tournament-wide page
 ### Generating the draw
 This is all done from an admin interface (*i.e.*, by the tab director or adjudication core member).
 
-1. **Setting availability.** For each round, you need to set the venue, team and adjudicator availability. To do this, click the round on the right of the menu, then click **Venue Checkins**, **Adj Checkins** and **Team Checkins** in turn. On each page, edit the availability and click **Save changes**.
+1. **Set availability.** For each round, you need to set the venue, team and adjudicator availability. To do this, click the round on the right of the menu, then click **Venue Checkins**, **Adj Checkins** and **Team Checkins** in turn. On each page, edit the availability and click **Save changes**.
     <table><tr><td> <em>Note:</em> You don't need to do Participant Checkins. That feature doesn't factor into the draw. It was implemented to replace the roll call with barcode scanning, which you may or may not like to use.</td></tr></table>
 
 2. **Generate the draw.** Go to the **Draw** page (at the top-left of the page). Follow the instructions to generate the draw.
@@ -57,7 +57,7 @@ Once you've got all the results entered and confirmed, you're ready to progress 
 3. Click your tournament.
 4. Change the *Current round* field.
 
-<table><tr><td><p><strong>Warning!</strong> When you advance to the next round, if you've enabled public results, the results for the current round (which is now the previous round) will be release to the public *unless* the round is marked as "silent" in the database. So if you're careful about when results should be released, don't change the current round until you're ready to release those results.</p>
+<table><tr><td><p><strong>Warning!</strong> When you advance to the next round, if you've enabled public results, the results for the current round (which is now the previous round) will be release to the public <em>unless</em> the round is marked as "silent" in the database. So if you're careful about when results should be released, don't change the current round until you're ready to release those results.</p>
 
 <div>There is a design assumption that you will always want to release results for non-silent rounds before you start working on the draw for the next round. If this isn't true for you, please get in touch with us so that we know. The workaround is to make all rounds silent, then unsilent them when you're ready to release results.</div></td></tr></table>
 
