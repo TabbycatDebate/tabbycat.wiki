@@ -26,4 +26,12 @@ The '''who-beat-whom''' rule applies whenever there are exactly two teams left t
 
 Who-beat-whom does not apply when there are three or more teams that are otherwise equal.
 
-'''Draw strength''' is also known as '''win points''' or '''opp wins''', and is just the sum of the number of wins of every team that the team has faced so far.
+{|
+|-
+| ''Technical note:'' Whenever who-beat-whom is invoked, a message is printed to the logs, which'll look something like this:
+```
+2014-08-17T23:57:43.074923+00:00 app[web.1]: who beat whom, Yale 2 vs Cornell 1: None wins against None
+```
+|}
+
+'''Draw strength''' is also known as '''win points''' or '''opp wins''', and is the sum of the number of wins of every team that the team has faced so far.
