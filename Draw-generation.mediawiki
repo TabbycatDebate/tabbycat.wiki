@@ -135,3 +135,18 @@ The settings that should be used for some tournaments are as follows:
 |-
 | &nbsp; || Avoid conflicts || <code>off</code>
 |}
+
+== What do I do if the draw looks wrong? ==
+We've never encountered this situation before, but if you look at a draft draw and notice there's something wrong about it&mdash;say, it pulled up the wrong team&mdash;the only resolution is to edit the database through the back-end.
+
+{|
+|-
+|'''Warning!''' You can wreak a ''lot'' of havoc by editing the database, if you get something wrong. When you do this, the system doesn't check that a team isn't in two debates in the same round or anything like that, but Tabbycat will break later if there is. So be really, ''really'', careful.
+|}
+
+To do this:
+# Go to the Django admin interface (''BASE_URL/admin'').
+# Next to ''Debates'', click '''Change'''.
+# Find the debate you want to switch, and click on its ID.
+# Edit the ''Debate teams''. Always make sure there is exactly one affirmative team and exactly one negative team. (It's fine if the database is in an "invalid" state momentarily, so long as no-one else is doing anything at the same time.)
+# Once you've made ''all'' the necessary changes, go back to the draw page, check that the new draft draw looks as you expect, and confirm it.
