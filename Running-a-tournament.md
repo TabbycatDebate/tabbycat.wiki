@@ -29,7 +29,7 @@ This is all done from an admin interface (*i.e.*, by the tab director or adjudic
 2. **Generate the draw.** Go to the **Draw** page (at the top-left of the page). Follow the instructions to generate the draw.
     <table><tr><td> <p><em>Note:</em> Tabbycat will show you a draft draw before you confirm it. In the draft draw, it'll show you details so that you can understand how it came up with the draw, pointing out pull-ups and conflict swaps and the like. This is for you to double-check. While there are some basic tests on the draw algorithm, it never hurts to sanity-check it again. But you can't actually modify the draw from the user interface, and we've never needed to. </p>
 
-        <div>If you <em>do</em> find something wrong with a draft draw, the only remedy is to edit the database directly. Needless to say, you should be very careful about doing this (and make a backup before trying).</div></td></tr></table>
+        <div>If you <em>do</em> find something wrong with a draft draw, the only remedy is to edit the database directly. See [[Draw generation#what-do-i-do-if-the-draw-looks-wrong]] for instructions.</div></td></tr></table>
 
 3. **Allocate adjudicators.** Click **Edit adjudicators** and allocate adjudicators. It's a good idea to save periodically, in case something goes wrong or you want to revert.
 
