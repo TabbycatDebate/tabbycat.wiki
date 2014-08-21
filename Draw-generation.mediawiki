@@ -139,11 +139,11 @@ The settings that should be used for some tournaments are as follows:
 == What do I do if the draw looks wrong? ==
 We've never encountered this situation before, but if you look at a draft draw and notice there's something wrong&mdash;say, it pulled up the wrong team&mdash;the only resolution is to edit the database through the back-end.
 
-You can do this before the first result is entered for any of the affected debates. But it's an exceptionally bad idea to do this once any result for the round is entered (by which time the debates should be over anyway), because some data will be deleted, and not necessarily all the data that should be.
+You can do this before the first result is entered for any of the affected debates. There's no continued relationship between the draw and previous rounds' results, so it's safe to edit it. But it's an exceptionally bad idea to do this once any result for the round is entered (by which time the debates should be over anyway), because some data will be deleted, and not necessarily all the data that should be.
 
 {|
 |-
-|'''Warning!''' You can wreak a ''lot'' of havoc by editing the database, if you get something wrong. When you do this, the system doesn't check that a team isn't in two debates in the same round or anything like that, but Tabbycat will break later if there is. So be really, ''really'', careful.
+|'''Warning!''' You can wreak a ''lot'' of havoc by editing the database, if you get something wrong. When you do this, the system doesn't check that a team isn't in two debates in the same round or anything like that, so you won't get any warnings, but Tabbycat will break later, possibly spectacularly. So be really, ''really'', careful.
 |}
 
 To do this:
