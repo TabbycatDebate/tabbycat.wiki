@@ -1,7 +1,7 @@
 ### Practical stuff
 * [[Installing locally]]
 * [[Installing on Heroku]]
-* [[Setting up a tournament]]
+* [[Importing initial data]]
 * [[Running a tournament]]
 
 ### Feature and design notes
