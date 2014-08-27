@@ -1,6 +1,10 @@
+This page outlines a few things you should do at the start of a tournament, after you've [[imported the initial data|Importing initial data]]. Once you've done these, proceed to [[running a tournament]].
+
 ## Configuration
-1. After importing all your data, log into the site as an admin, and go to the tournament configuration page by clicking **Config** at the top. Adjust the speaker ranges and interface options to your liking.
-2. Go to the /admin/ area to add any users that should have access to data-entry functions, but not the main tab backend. See [[User accounts and interfaces#adding accounts]] for information on how to do this.
+After importing all your data, log into the site as an admin, and go to the tournament configuration page by clicking **Config** at the top. Adjust the speaker ranges and interface options to your liking.
+
+## Create user accounts for other people
+Go to the /admin/ area to add any users that should have access to data-entry functions, but not the main tab backend. See [[User accounts and interfaces#adding accounts]] for information on how to do this.
     <table><tr><td><em>Note:</em> The people you're adding accounts for should be physically present when you do this, so that they can enter their password.</td></tr></table>
 
 ## In the briefing
