@@ -1,5 +1,7 @@
 When running Tabbycat on the internet, we set it up on [Heroku](http://www.heroku.com/). The project is set up to be good to go on Heroku, and it works well for us, so if you'd like to run it online, we recommend that you do the same. Naturally, this requires you to have a Heroku account.
 
+You need to have at least a passing familiarity with command-line interfaces to get through this. We'll talk you through the rest. We know this works on Linux and OS X. We haven't tried Windows, but in principle there should be a way.
+
 If you're just trying Tabbycat out for the first time or don't need internet accessibility, you might consider [[installing locally]].
 
 ## Quick start
