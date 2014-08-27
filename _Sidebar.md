@@ -3,7 +3,7 @@
 **Practical stuff**<br />
 [[Installing locally]]<br />
 [[Installing on Heroku]]<br />
-[[Setting up a tournament]]<br />
+[[Importing initial data]]<br />
 [[Running a tournament]]
 
 **Feature and design notes**<br />
