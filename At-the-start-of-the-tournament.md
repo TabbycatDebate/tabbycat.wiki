@@ -1,0 +1,12 @@
+## Configuration
+1. After importing all your data, log into the site as an admin, and go to the tournament configuration page by clicking **Config** at the top. Adjust the speaker ranges and interface options to your liking.
+2. Go to the /admin/ area to add any users that should have access to data-entry functions, but not the main tab backend. See [[User accounts and interfaces#adding accounts]] for information on how to do this.
+    <table><tr><td><em>Note:</em> The people you're adding accounts for should be physically present when you do this, so that they can enter their password.</td></tr></table>
+
+## In the briefing
+
+If you're using the online submissions feature, some things you should probably mention in the briefing:
+
+* Adjudicators must fill out ballots completely, including motions and venues - they are entered into the system.
+* There is a static URL for each person's ballots and feedback forms. It can be bookmarked, or the page can refreshed after each round.
+* If people submit a result or feedback online, they should indicate that they have done so on the paper copy of their ballot.
