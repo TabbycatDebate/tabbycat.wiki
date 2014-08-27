@@ -1,4 +1,4 @@
-Once you've got all the [[data imported|Importing initial data]], you're ready to go! This page outlines what you would do for each round during the tournament.
+Once you've finished the steps in *[[At the start of a tournament]]*, you're ready to go! This page outlines what you would do for each round during the tournament. After the tournament, proceed to *[[After a tournament]]*.
 
 The menu is at the top of the page. In the admin interface, tournament-wide pages and frequently-used round-specific pages for the current round are on the left. Round-specific pages for all rounds are on the right.
 
