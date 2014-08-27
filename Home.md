@@ -2,7 +2,9 @@
 * [[Installing locally]]
 * [[Installing on Heroku]]
 * [[Importing initial data]]
+* [[At the start of a tournament]]
 * [[Running a tournament]]
+* [[After a tournament]]
 
 ### Feature and design notes
 * [[Usage tracking]]
