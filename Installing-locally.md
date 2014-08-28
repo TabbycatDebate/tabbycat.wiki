@@ -52,20 +52,28 @@ The project depends on having Python 2.7, pip, virtualenv, Git, PostgreSQL, and 
 
        and try again. (See [issue #33](https://github.com/czlee/tabbycat/issues/33) for more details.)
 
-5. Copy ```local_settings.example``` to ```local_settings.py``` and edit the settings on lines 20-29 to match your database setup and the details of your blank database.
+5. If you haven't already got one, create a blank database.
 
-6. Sync and migrate the database:
+        $ createdb YOUR_DATABASE_NAME
+
+   (If you've created a separate PostgresQL account for the database, you might precede this with `PGUSER=...`.)
+
+6. Copy ```local_settings.example``` to ```local_settings.py``` and edit the settings in the `DATABASES` dictionary to match your database setup and the details of your blank database.  You most likely need to set `'NAME'`, `'USER'` and `'PASSWORD'`, to `YOUR_DATABASE_NAME`, your PostgresQL username and password respectively.
+
+7. Sync and migrate the database:
 
         $ python manage.py syncdb
         $ python manage.py schemamigration debate --initial
         $ python manage.py migrate debate
 
-7. Start the local server using:
+   It's okay if the last line fails because something "already exists".
+
+8. Start the local server using:
 
         $ foreman start
 
-8. Open the site up by visiting [http://0.0.0.0:5000/](http://0.0.0.0:5000/)
+9. Open the site up by visiting [http://0.0.0.0:5000/](http://0.0.0.0:5000/)
 
-Note that to resume running the server at a later date, you will need change to the project's directory and repeat **step 3** and **step 8** each time.
+Note that to resume running the server at a later date, you will need change to the project's directory and repeat **step 3** and **step 9** each time.
 
 Naturally, your database is probably currently empty, so proceed to [[setting up a tournament]].
