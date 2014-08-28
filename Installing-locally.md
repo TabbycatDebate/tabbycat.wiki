@@ -76,4 +76,4 @@ The project depends on having Python 2.7, pip, virtualenv, Git, PostgreSQL, and 
 
 Note that to resume running the server at a later date, you will need change to the project's directory and repeat **step 3** and **step 9** each time.
 
-Naturally, your database is probably currently empty, so proceed to [[setting up a tournament]].
+Naturally, your database is probably currently empty, so proceed to [[importing initial data]].
