@@ -15,6 +15,8 @@ But before you do that&mdash;Tabbycat is still in a development state, so you mi
 #### Deploying to Heroku
 Once you've got a local copy of the git repository, these commands can be used to deploy to Heroku, provided you have set up the [Heroku Toolbelt](https://devcenter.heroku.com/articles/getting-started-with-python#local-workstation-setup). Note that you don't need to [[install locally|Installing locally]] if you are just going to be running the tournament online.
 
+If you need to use the `import_tournament` command to import initial data, skip the lines with `manage.py` in them. Have a look at [[Importing initial data#using-import_tournament-on-a-heroku-setup]] for instructions.
+
     $ heroku create
     $ heroku config:set HEROKU=1
     $ git push heroku master
