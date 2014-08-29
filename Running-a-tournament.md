@@ -7,9 +7,10 @@ The menu is at the top of the page. In the admin interface, tournament-wide page
 The workflow for each round is:
 
 1. [[Generate the draw|Running a tournament#generating-the-draw]]
-2. Have the debates
-3. [[Enter results|Running a tournament#entering-results]]
-4. [[Advance to the next round|Running a tournament#advancing-the-current-round]]
+2. [[Release the draw|Running a tournament#releasing-the-draw]]
+3. Have the debates
+4. [[Enter results|Running a tournament#entering-results]]
+5. [[Advance to the next round|Running a tournament#advancing-the-current-round]]
 
 ## Generating the draw
 This is all done from an admin interface (*i.e.*, by the tab director or adjudication core member).
@@ -24,10 +25,21 @@ This is all done from an admin interface (*i.e.*, by the tab director or adjudic
 
 3. **Allocate adjudicators.** Click **Edit adjudicators** and allocate adjudicators. It's a good idea to save periodically, in case something goes wrong or you want to revert.
 
-4. **Release to public.** If you're using the public draw function, use the **Release to Public** button to publicly display the draw page.
+## Releasing the draw
+Once you're happy with your adjudicator allocation, you're ready to start the round.
 
-5. **Enter motions.** Enter the motion(s) for each round on the Motions page.
-    <table></tr><td><em>Note:</em> Currently, this is mandatory. We eventually intend to make it optional, but this is low priority. If you'd like it to be optional, please get in touch with us and we'll accord it higher priority.</td></tr></table>
+1. **Release to general assembly.** From the (confirmed) *Draw* page, go to **Show by Venue** or **Show by Team** (whichever you prefer). Then put it up on the projector. There are automatic scroll buttons.
+
+    <table><tr><td> <p><em>Notes:</em></p><ol><li>The main <em>Draw</em> page shows a ranked draw, <em>i.e.</em> teams can infer their position on the tab from the version on the admin interface. Unless you want to spare teams the fun of backtabbing, you probably don't want them to see this. So you should turn the projector off before you log in to Tabbycat on the projected computer, and only turn it on once you have the <em>Show by Venue</em> or <em>Show by Team</em> draw up.</li>
+<li>If you find the slowest scroll button too slow, or the fastest one too fast, please let us know.</li>
+<li>To avoid the site from being overloaded by anxious refreshers, we recommend not releasing the draw to the public until after it's been seen by general assembly.</li></ol></td></tr></table>
+
+2. **Release to public.** If you're using the public draw function, use the **Release to Public** button to publicly display the draw page.
+
+3. **Release motions to general assembly.** Release the motions however you would normally release the motions. (Tabbycat won't do this for you.)
+
+4. **Enter and release motions.** Enter the motion(s) for each round on the Motions page, then use the **Release Motions to Public** button to publicly display them.
+    <table></tr><td><em>Note:</em> Currently, it's mandatory to enter motions into the system. (You don't have to release them, just enter them.) We eventually intend to make it optional, but this is low priority. If you'd like it to be optional, please get in touch with us and we'll accord it higher priority.</td></tr></table>
 
 ## Entering results
 See [[Data entry]] for more details about this process.
