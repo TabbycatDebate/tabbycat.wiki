@@ -163,3 +163,14 @@ To do this:
 #*# Scroll to the bottom of the page, set the dropdown box to "Delete selected debates", and click Go.
 #*# Review the confirmation before proceeding.
 #Once you've made ''all'' the necessary changes, go back to the draw page, check that the new draft draw looks as you expect, and confirm it.
+
+==Technical notes==
+''The information in this section should be read in conjunction with the source code documentation.''
+
+The draw module is based around <code>DrawGenerator</code>, a factory function that returns a subclass of <code>BaseDrawGenerator</code>. <code>DrawGenerator</code> takes two mandatory arguments: <code>draw_type</code>, a string, and <code>teams</code>, a list of <code>Team</code>-like objects.
+
+As a design principle, the draw module does not rely on internal knowledge of <code>models.py</code>. Rather, to enforce abstraction and to ease unit testing, it is written as a stand-alone module that could, in principle, be used by other applications. Therefore, it defines an interface and uses duck-typing to work with inputs.
+
+<code>Team</code>-like objects are the main part of this interface. The draw module doesn't provide a base object for <code>Team</code>-like objects, nor does it expect them to be a Django model or be called <code>Team</code>. Rather, it merely expects <code>Team</code>-like objects to have certain attributes, depending on the options passed to <code>DrawGenerator</code>. For example, for power-paired draws, <code>Team</code>-like objects must have the <code>points</code> attribute. (For further details, refer to the source code.) Because <code>DrawGenerator</code> returns the same objects in some methods, <code>Team</code>-like objects must be hashable.
+
+The <code>make_draw()</code> method returns a list of <code>Pairing</code> objects. The <code>Pairing</code> class is defined in the draw module. Its <code>teams</code> attribute (and all attributes derived from it) contain the same <code>Team</code>-like objects that were passed to <code>DrawGenerator</code>.
