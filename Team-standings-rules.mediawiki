@@ -1,6 +1,6 @@
 There are currently two sets of rules implemented for ordering teams. You choose which one on the tournament configuration page, using the '''Team standings rule''' setting. There are two allowed values: <code>australs</code> and <code>nz</code>. If you use any other values, Tabbycat will crash.
 
-There are plans to make this more configurable than it is currently. If you need any other standings rules, please contact Chuan-Zheng to get them added ([https://github.com/czlee/tabbycat#licensing-and-development contact details here]).
+There are plans to make this more configurable than it is currently. If you need any other standings rules, please contact Chuan-Zheng to get them added ([https://github.com/czlee/tabbycat#licensing-development-and-contact contact details here]).
 
 :''See also: [[Draw generation]]
 
