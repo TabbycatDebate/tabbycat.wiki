@@ -21,9 +21,9 @@ We've written a management command called `import_tournament` to help automate t
 
 1. Copy and rename the ```data/dummy``` folder
 2. See the CSV files in the new folder, and add/replace the data as per your tournament. Note that the institutions (*i.e.* first column) in the ```speakers.csv``` and ```adjudicators.csv``` files must match the institutions in the second columnof the ```institutions.csv``` file. And that all CSV files must end with a blank line.
-3. Use this command, replacing 'dummy' with your new folder's name:
+3. Use this command, replacing 'dummy' with your new folder's name and '7' with the number of rounds in your tournament:
 
-        $ ./manage.py import_tournament dummy
+        $ ./manage.py import_tournament dummy 7
 
 ### Using `import_tournament` on a Heroku setup
 
