@@ -68,9 +68,9 @@ The project depends on having Python 2.7, pip, virtualenv, Git, PostgreSQL, and 
 
 7. Sync and migrate the database:
 
-        $ python manage.py syncdb
-        $ python manage.py schemamigration debate --initial
+        $ python manage.py makemigrations debate
         $ python manage.py migrate debate
+        $ python manage.py createsuperuser
 
    It's okay if the last line fails because something "already exists".
 
