@@ -46,15 +46,17 @@ The project depends on having Python 2.7, pip, virtualenv, Git, PostgreSQL, and 
 
             $ ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install -r requirements.txt
 
-    2. Installing `pylibmc` might fail. There are a few dependencies, which (to our knowledge) include `python-dev` and `libmemcached-dev` on **Linux.** You should try installing these using (just the ones you need):
+    2. Installing `pylibmc` might fail on **Linux**. There are a few dependencies, which (to our knowledge) include `python-dev` and `libmemcached-dev` on. You should try installing these using (just the ones you need):
 
             $ sudo apt-get install python-dev libmemcached-dev
 
        and try again. (See [issue #33](https://github.com/czlee/tabbycat/issues/33) for more details.)
-
-    If on **OS X** you should install [homebrew](http://brew.sh) and try installing:
+    
+    3. Installing `pylibmc` might also fail on **OS X**. You should install [homebrew](http://brew.sh) and try installing:
 
             $ brew install libmemcached
+
+       and try again. (See [issue #33](https://github.com/czlee/tabbycat/issues/33) for more details.)
 
 5. If you haven't already got one, create a blank database.
 
