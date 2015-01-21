@@ -25,6 +25,8 @@ We've written a management command called `import_tournament` to help automate t
 
         $ ./manage.py import_tournament dummy 7
 
+4. Assuming the command completes successfully without errors, you should double check the data in the Django interface, as described above in *Manual setup.* In particular you should check that the *Rounds* have the correct draw types and that silent rounds have been marked correctly.
+
 ### Using `import_tournament` on a Heroku setup
 
 At present the `import_tournament` script does not work on Heroku. For now, if you want to automate the import process, do as follows:
