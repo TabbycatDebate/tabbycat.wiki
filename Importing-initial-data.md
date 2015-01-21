@@ -29,7 +29,7 @@ We've written a management command called `import_tournament` to help automate t
 
 At present the `import_tournament` script does not work on Heroku. For now, if you want to automate the import process, do as follows:
 
-1. Install Tabbycat locally (if you haven't already).
+1. Install Tabbycat locally (if you haven't already). Note: this folder's name is used for URLS; it should only contain lower case letters along with _'s and -'s (do not use spaces).
 
 2. Use the `import_tournament` command, as above.
 
