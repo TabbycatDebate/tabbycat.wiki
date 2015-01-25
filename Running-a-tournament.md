@@ -53,12 +53,7 @@ You can track data entry from the **Status** page in an admin account.
 
 ## Advancing the current round
 
-Once you've got all the results entered and confirmed, you're ready to progress to the next round. There isn't currently a way to do this from the user interface. Do advance to the next round:
-
-1. Go to the Django /admin/ area.
-2. Next to *Tournaments*, click **Change**.
-3. Click your tournament.
-4. Change the *Current round* field.
+Once you've got all the results entered and confirmed, you're ready to progress to the next round. This can be done by going to the **Status** area, and then using the **Advance** button.
 
 <table><tr><td><p><strong>Warning!</strong> When you advance to the next round, if you've enabled public results, the results for the current round (which is now the previous round) will be release to the public <em>unless</em> the round is marked as "silent" in the database. So if you're careful about when results should be released, don't change the current round until you're ready to release those results.</p>
 
