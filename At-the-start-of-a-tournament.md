@@ -1,7 +1,7 @@
 This page outlines a few things you should do at the start of a tournament, after you've [[imported the initial data|Importing initial data]]. Once you've done these, proceed to *[[Running a tournament]]*.
 
 ## Configuration
-After importing all your data you can log into the site as an administrator by loading up the homepage and then using the *Login* button in the lower-right. From there you should go to the administration section of your tournament, and then go to the tournament configuration page by clicking **Config** at the top. Adjust the speaker ranges and interface options to your liking.
+After importing all your data you can log into the site as an administrator by loading up the homepage and then using the *Login* button in the lower-right. From there you should go to the administration section of your tournament, and then go to the tournament configuration page by clicking **Tournament Config** at the bottom right. Adjust the debate rules and interface options to your liking then hit **Save** when finished.
 
 ## Create user accounts for other people
 Go to the Django Admin area (link in the lower-right) to add any users that should have access to data-entry functions, but not the main tab backend. See [[User accounts and interfaces#adding accounts]] for information on how to do this.
