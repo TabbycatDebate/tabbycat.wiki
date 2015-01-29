@@ -23,7 +23,7 @@ We've written a management command called `import_tournament` to help automate t
 2. See the CSV files in the new folder, and add/replace the data as per your tournament. Note that the institutions (*i.e.* first column) in the ```speakers.csv``` and ```adjudicators.csv``` files must match the institutions in the second columnof the ```institutions.csv``` file. And that all CSV files must end with a blank line.
 3. Use this command, replacing 'dummy' with your new folder's name and '7' with the number of rounds in your tournament:
 
-        $ ./manage.py import_tournament dummy 7
+        $ ./manage.py import_tournament dummy 7 no
 
 4. Assuming the command completes successfully without errors, you should double check the data in the Django interface, as described above in *Manual setup.* In particular you should check that the *Rounds* have the correct draw types and that silent rounds have been marked correctly.
 
