@@ -21,8 +21,9 @@ If you need to use the `import_tournament` command to import initial data, skip 
     $ heroku config:set HEROKU=1
     $ git push heroku master
     $ heroku ps:scale web=1
-    $ heroku run python manage.py syncdb
+    $ heroku run python manage.py makemigrations debate
     $ heroku run python manage.py migrate
+    $ heroku run python manage.py createsuperuser
     $ heroku addons:add memcachier
     $ heroku addons:add pgbackups
     $ heroku addons:add newrelic
