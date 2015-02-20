@@ -45,7 +45,7 @@ Once you're happy with your adjudicator allocation, you're ready to start the ro
 See [[Data entry]] for more details about this process.
 
 6. Enter debate results and feedback as they come in (and/or allow online entry of results and feedback).
-7. Both results and feedback entered in the tab room or online need to be confirmed before the results are counted.
+7. Both results and feedback entered in the tab room or online need to be confirmed before the results are counted. To confirm a debate ballot and the debate as a whole, the confirmed checkbox under *Ballot Status* should be ticket in addition to the *Debate Status* being set to Confirmed.
 
 You can track data entry from the **Status** page in an admin account.
 
