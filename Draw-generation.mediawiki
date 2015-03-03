@@ -20,7 +20,7 @@ The options are on the '''Config''' page.
 <code>pullup_bottom</code><br />
 <code>pullup_random</code></p>
 
-<p>If sides are <code>random</code> or <code>balanced</code>:<br />
+<p>If sides are <code>random</code> or <code>balance</code>:<br />
 <code>intermediate</code><br />
 <code>intermediate_bubble_up_down</code></p>
 
