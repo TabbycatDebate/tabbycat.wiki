@@ -19,15 +19,12 @@ If you need to use the `import_tournament` command to import initial data, skip 
 
     $ heroku create
     $ heroku addons:add memcachier
-
     $ git push heroku master
-
     $ heroku run python manage.py makemigrations debate
     $ heroku run python manage.py migrate
     $ heroku run python manage.py createsuperuser
     $ heroku config:add WAITRESS_THREADS=4
-    $ heroku config:add DEBUG=0                (note lower case)
-
+    $ heroku config:add DEBUG=0
     $ heroku open
 
 ## Addons
