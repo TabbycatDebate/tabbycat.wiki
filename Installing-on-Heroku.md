@@ -25,7 +25,6 @@ If you need to use the `import_tournament` command to import initial data, skip 
     $ heroku run python manage.py makemigrations debate
     $ heroku run python manage.py migrate
     $ heroku run python manage.py createsuperuser
-    $ heroku ps:scale web=1
     $ heroku open
 
 ## Addons
