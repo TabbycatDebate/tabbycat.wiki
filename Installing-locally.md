@@ -36,27 +36,19 @@ The project depends on having Python 2.7, pip, virtualenv, Git, PostgreSQL, and 
 
         $ source venv/bin/activate
 
-3. Install the project's requirements. Note this requires an internet connection and can take some time:
+3. Upgrade to the latest version of the pip installer:
 
-        $ pip install -r requirements.txt
+        $ pip install --upgrade pip
+
+4. Install the project's requirements. Note this requires an internet connection and can take some time:
+
+        $ pip install -r requirements_common.txt
 
    *Known issues with requirements installation:*
 
     1. If on OS X 10.9+ or using XCode 5.1+, installing `psycopg2` may fail. In that case, run the following:
 
-            $ ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install -r requirements.txt
-
-    2. Installing `pylibmc` might fail on **Linux**. There are a few dependencies, which (to our knowledge) include `python-dev` and `libmemcached-dev` on. You should try installing these using (just the ones you need):
-
-            $ sudo apt-get install python-dev libmemcached-dev
-
-       and try again. (See [issue #33](https://github.com/czlee/tabbycat/issues/33) for more details.)
-    
-    3. Installing `pylibmc` might also fail on **OS X**. You should install [homebrew](http://brew.sh) and try installing:
-
-            $ brew install libmemcached
-
-       and try again. (See [issue #33](https://github.com/czlee/tabbycat/issues/33) for more details.)
+            $ ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install -r requirements_common.txt
 
 5. If you haven't already got one, create a blank database.
 
@@ -68,17 +60,17 @@ The project depends on having Python 2.7, pip, virtualenv, Git, PostgreSQL, and 
 
 7. Sync and migrate the database:
 
-        $ python manage.py makemigrations debate
-        $ python manage.py migrate
-        $ python manage.py createsuperuser
+        $ dj makemigrations debate
+        $ dj migrate
+        $ dj createsuperuser
 
    It's okay if the last line fails because something "already exists".
 
 8. Start the local server using:
 
-        $ foreman start
+        $ dj runserver
 
-9. Open the site up by visiting [http://0.0.0.0:5000/](http://0.0.0.0:5000/)
+9. Open the site up by visiting [127.0.0.1:8000](http://127.0.0.1:8000/)
 
 Note that to resume running the server at a later date, you will need change to the project's directory and repeat **step 3** and **step 9** each time.
 
