@@ -5,7 +5,7 @@ You need to have at least a passing familiarity with command-line interfaces to 
 If you're just trying Tabbycat out for the first time or don't need internet accessibility, you might consider [[installing locally]].
 
 ## Installation instructions
-This isn't necessarily the only way to install Tabbycat, it's just a way that we know works. (If you're familiar with Heroku and Git, then we trust you'll know what you're doing.)
+This isn't necessarily the only way to install Tabbycat, it's just a way that we know works. (If you're familiar with Heroku and Git, then we trust you'll know what you're doing.) We've tested it successfully on Windows, Linux and Mac OS.
 
 <table><tr><td>You don't need to [[install locally|Installing locally]] if you are just going to be running the tournament online.</td></tr></table>
 
