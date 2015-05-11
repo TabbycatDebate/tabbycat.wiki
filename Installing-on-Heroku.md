@@ -15,7 +15,7 @@ If you don't already have it, go to https://toolbelt.heroku.com/ and install Her
 (To our knowledge, there's no way to install Tabbycat without Heroku Toolbelt, because you need it in order to initialize the database.)
 
 #### 2. Clone the Git repository.
-You first need to clone the Git repository to your computer. Open Command Prompt (Windows) or Terminal (Linux, Mac OS). Navigate to an appropriate directory on your computer using `cd` (creating directories using `mkdir` as appropriate), then run this command (without the `$` sign):
+You first need to clone the Git repository to your computer. Open **Command Prompt** (Windows) or **Terminal** (Linux, Mac OS). Navigate to an appropriate directory on your computer using `cd` (creating directories using `mkdir` as appropriate), then run this command (without the `$` sign):
 
     $ git clone https://github.com/czlee/tabbycat.git
 
