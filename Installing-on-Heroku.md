@@ -1,24 +1,38 @@
 When running Tabbycat on the internet, we set it up on [Heroku](http://www.heroku.com/). The project is set up to be good to go on Heroku, and it works well for us, so if you'd like to run it online, we recommend that you do the same. Naturally, this requires you to have a Heroku account.
 
-You need to have at least a passing familiarity with command-line interfaces to get through this. We'll talk you through the rest. We know this works on Linux and OS X. We haven't tried Windows, but in principle there should be a way.
+You need to have at least a passing familiarity with command-line interfaces to get through this. We'll talk you through the rest.
 
 If you're just trying Tabbycat out for the first time or don't need internet accessibility, you might consider [[installing locally]].
 
-## Quick start
-#### Forking the Git repository
-You first need to clone the Git repository to your computer, using
+## Installation instructions
+This isn't necessarily the only way to install Tabbycat, it's just a way that we know works. (If you're familiar with Heroku and Git, then we trust you'll know what you're doing.)
+
+<table><tr><td>You don't need to [[install locally|Installing locally]] if you are just going to be running the tournament online.</td></tr></table>
+
+#### 1. Install Heroku Toolbelt
+If you don't already have it, go to https://toolbelt.heroku.com/ and install Heroku Toolbelt.
+
+(To our knowledge, there's no way to install Tabbycat without Heroku Toolbelt, because you need it in order to initialize the database.)
+
+#### 2. Clone the Git repository.
+You first need to clone the Git repository to your computer. Open Command Prompt (Windows) or Terminal (Linux, Mac OS). Navigate to an appropriate directory on your computer using `cd` (creating directories using `mkdir` as appropriate), then run this command (without the `$` sign):
 
     $ git clone https://github.com/czlee/tabbycat.git
 
-But before you do that&mdash;Tabbycat is still in a development state, so you might find yourself making some tweaks to the source code. So it might be worth forking the repository on GitHub, and then cloning your forked repository instead.
+Then navigate to your new directory:
 
-#### Deploying to Heroku
-Once you've got a local copy of the git repository, these commands can be used to deploy to Heroku, provided you have set up the [Heroku Toolbelt](https://devcenter.heroku.com/articles/getting-started-with-python#local-workstation-setup). Note that you don't need to [[install locally|Installing locally]] if you are just going to be running the tournament online.
+    $ cd tabbycat
 
-If you need to use the `import_tournament` command to import initial data, skip the lines with `manage.py` in them. Have a look at [[Importing initial data#using-import_tournament-on-a-heroku-setup]] for instructions.
+<table><tr><td>If this is your second time creating a Tabbycat instance on Heroku from this computer, you don't need to clone the repository a second time. Just run <code>git pull</code> to update the code to the latest version, and press ahead to step 3: Deploy to Heroku.</td></tr></table>
 
+#### 3. Deploy to Heroku.
+Now, run the following commands (without the `$` signs), except:
+* If you need to use the `import_tournament` command to import initial data, skip the lines with `manage.py` in them. Have a look at [[Importing initial data#using-import_tournament-on-a-heroku-setup]] for instructions.
+* If you want to specify the Heroku URL of your website, instead of the first line, use `heroku create yourtournamenturl`, and your website will be at *yourtournamenturl.herokuapp.com*.
+
+```
     $ heroku create
-    $ heroku addons:add memcachier
+    $ heroku addons:create memcachier
     $ heroku config:add WAITRESS_THREADS=4
     $ heroku config:add DEBUG=0
     $ git push heroku master
@@ -26,6 +40,7 @@ If you need to use the `import_tournament` command to import initial data, skip 
     $ heroku run python manage.py migrate
     $ heroku run python manage.py createsuperuser
     $ heroku open
+```
 
 ## Addons
 
