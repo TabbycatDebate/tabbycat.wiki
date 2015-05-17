@@ -34,4 +34,4 @@ Who-beat-whom does not apply when there are three or more teams that are otherwi
 ```
 |}
 
-'''Draw strength''' is also known as '''win points''' or '''opp wins''', and is the sum of the number of wins of every team that the team has faced so far.
+'''Draw strength''', also known as '''win points''', '''opp wins''' and '''opp strength''', is the sum of the number of wins of every team that the team has faced so far.
