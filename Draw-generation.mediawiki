@@ -73,7 +73,6 @@ There are three methods:
 * <code>random</code> allocates randomly. Some tournaments might like this, but most will probably want to use <code>balance</code>, because <code>random</code> doesn't guarantee that a team won't be (say) affirming the entire tournament.
 * <code>balance</code> assigns the team that has affirmed less so far the affirmative side (and, therefore, the team that has negated less the negative side). If both teams have affirmed the same number of times, it assigns sides randomly.
 * <code>preallocated</code> is used for pre-allocated sides. If used, you must enter data for pre-allocated sides into the database, as specified below.
-* <code>preallocated</code> is used for pre-allocated sides. If used, you must enter data for pre-allocated sides into the database, as specified below.
 * <code>manual-ballot</code> is used for tournaments where the sides of the teams involved are not assigned in advance, but are instead determined by the teams themselves
 
 ==== Pre-allocated sides ====
