@@ -68,7 +68,7 @@ When sides are pre-allocated, an "odd bracket" is one that has an uneven number 
 <code>intermediate1</code> and <code>intermediate2</code> differ only in what happens if there aren't enough teams in the next bracket to fill the intermediate bubble. In <code>intermediate1</code>, it will just take teams from the bracket after that, and so on, until the intermediate bubble is filled. In <code>intermediate2</code>, it will split the intermediate bubble: the teams that can be paired with the next bracket form the first intermediate bubble, and then the teams that aren't form a new (unfilled) intermediate bubble, to be filled from teams from the bubble after that. This keeps going, splitting into as many intermediate bubbles as necessary, until all excess teams from the original odd bracket are paired.
 
 === Side allocations ===
-There are three methods:
+There are four methods:
 
 * <code>random</code> allocates randomly. Some tournaments might like this, but most will probably want to use <code>balance</code>, because <code>random</code> doesn't guarantee that a team won't be (say) affirming the entire tournament.
 * <code>balance</code> assigns the team that has affirmed less so far the affirmative side (and, therefore, the team that has negated less the negative side). If both teams have affirmed the same number of times, it assigns sides randomly.
