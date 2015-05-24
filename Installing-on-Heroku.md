@@ -33,8 +33,7 @@ Now, run the following commands (without the `$` signs), except:
 ```
     $ heroku create
     $ heroku addons:create memcachier
-    $ heroku config:add WAITRESS_THREADS=4
-    $ heroku config:add DEBUG=0
+    $ heroku config:add WAITRESS_THREADS=4 DEBUG=0
     $ git push heroku master
     $ heroku run python manage.py makemigrations debate
     $ heroku run python manage.py migrate
