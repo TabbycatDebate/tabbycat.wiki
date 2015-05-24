@@ -11,3 +11,5 @@ It's not possible to devise a single, universally-convenient import file format.
 1. Choose a name. We name importers after items of clothing in alphabetical order (starting at 'Anorak').
 2. Write a subclass of `BaseTournamentDataImporter`.
 3. Write the front-end interface. This will probably be a [Django management command](https://docs.djangoproject.com/en/1.8/howto/custom-management-commands/).
+
+*This page is incomplete. If you'd like to write your own tournament data importer, please contact Chuan-Zheng at czlee@stanford.edu.*
