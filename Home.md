@@ -13,4 +13,5 @@
 * [[Data entry]]
 * [[Draw generation]]
 * [[Team standings rules]]
+* [[Tournament data importers]]
 * [[Adjudicator allocation]]
