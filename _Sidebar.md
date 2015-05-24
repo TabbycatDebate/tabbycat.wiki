@@ -15,4 +15,5 @@
 [[Data entry]]<br />
 [[Draw generation]]<br />
 [[Team standings rules]]<br />
+[[Tournament data importers]]<br />
 [[Adjudicator allocation]]
