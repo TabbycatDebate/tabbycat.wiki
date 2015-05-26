@@ -36,11 +36,11 @@ The project depends on having Python 2.7, pip, virtualenv, Git, PostgreSQL, and 
 
         $ source venv/bin/activate
 
-3. Upgrade to the latest version of the pip installer:
+4. Upgrade to the latest version of the pip installer:
 
         $ pip install --upgrade pip
 
-4. Install the project's requirements. Note this requires an internet connection and can take some time:
+5. Install the project's requirements. Note this requires an internet connection and can take some time:
 
         $ pip install -r requirements_common.txt
 
@@ -50,15 +50,15 @@ The project depends on having Python 2.7, pip, virtualenv, Git, PostgreSQL, and 
 
             $ ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install -r requirements_common.txt
 
-5. If you haven't already got one, create a blank database.
+6. If you haven't already got one, create a blank database.
 
         $ createdb YOUR_DATABASE_NAME
 
    (If you've created a separate PostgresQL account for the database, you might precede this with `PGUSER=...`.)
 
-6. Copy ```local_settings.example``` to ```local_settings.py``` and edit the settings in the `DATABASES` dictionary to match your database setup and the details of your blank database.  You most likely need to set `'NAME'`, `'USER'` and `'PASSWORD'`, to `YOUR_DATABASE_NAME`, your PostgresQL username and password respectively.
+7. Copy ```local_settings.example``` to ```local_settings.py``` and edit the settings in the `DATABASES` dictionary to match your database setup and the details of your blank database.  You most likely need to set `'NAME'`, `'USER'` and `'PASSWORD'`, to `YOUR_DATABASE_NAME`, your PostgresQL username and password respectively.
 
-7. Sync and migrate the database:
+8. Sync and migrate the database:
 
         $ dj makemigrations debate
         $ dj migrate
@@ -66,12 +66,17 @@ The project depends on having Python 2.7, pip, virtualenv, Git, PostgreSQL, and 
 
    It's okay if the last line fails because something "already exists".
 
-8. Start the local server using:
+9. Start the local server using:
 
         $ dj runserver
 
-9. Open the site up by visiting [127.0.0.1:8000](http://127.0.0.1:8000/)
-
-Note that to resume running the server at a later date, you will need change to the project's directory and repeat **step 3** and **step 9** each time.
+10. Open the site up by visiting [127.0.0.1:8000](http://127.0.0.1:8000/)
 
 Naturally, your database is probably currently empty, so proceed to [[importing initial data]].
+
+### Starting up the server the next time
+To resume running the server at a later date, change to the Tabbycat directory and repeat steps 3 and 10, that is:
+
+        $ cd [wherever your tabbycat directory is]/tabbycat
+        $ source venv/bin/activate
+        $ dj runserver
