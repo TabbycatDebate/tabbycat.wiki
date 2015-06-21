@@ -35,7 +35,8 @@ Now, run the following commands (without the `$` signs), except:
     $ heroku addons:create memcachier
     $ heroku config:add WAITRESS_THREADS=4 DEBUG=0
     $ git push heroku master
-    $ heroku run python manage.py makemigrations auth
+    $ heroku run python manage.py migrate auth
+    $ heroku run python manage.py migrate
     $ heroku run python manage.py makemigrations debate
     $ heroku run python manage.py migrate
     $ heroku run python manage.py createsuperuser
