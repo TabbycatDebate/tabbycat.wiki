@@ -36,10 +36,11 @@ Now, run the script to deploy the app to Heroku. Replace `<yourappname>` with yo
 <table><tr><td><b>Note:</b> If this isn't your first tournament, the <code>heroku</code> Git remote might already be pointing to your first tournament. In this case, you should use the <code>--git-remote &lt;new_remote_name&gt;</code> option to get the script to create a new git remote for you, so you can use it in step 4.</td></tr></table>
 
 When this script finishes, it will open the app in your browser. It should look something like this:
-
+![Tabbycat bare screenshot](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/tabbycat-bare.png)
 
 #### 4. Import tournament data.
 In order to use the `import_tournament` command directly on the server, your data also needs to be on the server. The best way to get this data on to the server is to make a Git commit and `git push` it to the server.
+
 1. Place your CSV files in `data/yourtournamentname`, as described in [[Importing initial data]].
 2. Commit and push:
 ```
