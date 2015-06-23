@@ -28,10 +28,10 @@ Then navigate to your new directory:
 #### 3. Deploy to Heroku.
 Now, run the following commands (without the `$` signs), except:
 * If you need to use the `import_tournament` command to import initial data, skip the lines with `manage.py` in them. Have a look at [[Importing initial data#using-import_tournament-on-a-heroku-setup]] for instructions.
-* If you want to specify the Heroku URL of your website, instead of the first line, use `heroku create yourtournamenturl`, and your website will be at *yourtournamenturl.herokuapp.com*.
+* Replace `yourtournamenturl` with your preferred URL. Your website will be at *yourtournamenturl.herokuapp.com*.
 
 ```
-    $ heroku create
+    $ heroku create yourtournamenturl
     $ heroku addons:create memcachier
     $ heroku config:add WAITRESS_THREADS=4 DEBUG=0
     $ git push heroku master
