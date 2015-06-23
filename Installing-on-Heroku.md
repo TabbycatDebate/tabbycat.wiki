@@ -26,21 +26,33 @@ Then navigate to your new directory:
 <table><tr><td>If this is your second time creating a Tabbycat instance on Heroku from this computer, you don't need to clone the repository a second time. Just run <code>git pull</code> to update the code to the latest version, and press ahead to step 3: Deploy to Heroku.</td></tr></table>
 
 #### 3. Deploy to Heroku.
-Now, run the following commands (without the `$` signs), except:
-* If you need to use the `import_tournament` command to import initial data, skip the lines with `manage.py` in them. Have a look at [[Importing initial data#using-import_tournament-on-a-heroku-setup]] for instructions.
-* Replace `yourtournamenturl` with your preferred URL. Your website will be at *yourtournamenturl.herokuapp.com*.
-
+Now, run the script to deploy the app to Heroku. Replace `<yourappname>` with your preferred URL. Your website will be at *<yourappname>.herokuapp.com*.
 ```
-    $ heroku create yourtournamenturl
-    $ heroku addons:create memcachier
-    $ heroku config:add WAITRESS_THREADS=4 DEBUG=0
+    $ python deploy_heroku.py <yourappname>
+```
+* This script has other options that you might find useful. Run `python deploy_heroku.py --help` for details.
+
+<table><tr><td><b>Note:</b> If you'd prefer to import tournament data locally and push the database to Heroku using <a href="https://devcenter.heroku.com/articles/heroku-postgresql#pg-push"><code>heroku pg:push</code></a>, use the <code>--no-init-db</code> option. to prevent <code>deploy_heroku.py</code> from running initial migrations on the database.</td></tr></table>
+<table><tr><td><b>Note:</b> If this isn't your first tournament, the <code>heroku</code> Git remote might already be pointing to your first tournament. In this case, you should use the <code>--git-remote &lt;new_remote_name&gt;</code> option to get the script to create a new git remote for you, so you can use it in step 4.</td></tr></table>
+
+When this script finishes, it will open the app in your browser. It should look something like this:
+
+
+#### 4. Import tournament data.
+In order to use the `import_tournament` command directly on the server, your data also needs to be on the server. The best way to get this data on to the server is to make a Git commit and `git push` it to the server.
+1. Place your CSV files in `data/yourtournamentname`, as described in [[Importing initial data]].
+2. Commit and push:
+```
+    $ git commit -am"Add data for <yourtournamentname>"
     $ git push heroku master
-    $ heroku run python manage.py migrate auth
-    $ heroku run python manage.py migrate
-    $ heroku run python manage.py makemigrations debate
-    $ heroku run python manage.py migrate
-    $ heroku run python manage.py createsuperuser
-    $ heroku open
+```
+<table><tr><td><b>Note:</b> If you use <code>--git-remote</code> in step 3 to create your own Git remote, you should use that remote name instead of <code>heroku</code> in the last command above.
+
+You might like to create a new branch to keep this data off your master branch. If that sentence didn't make sense to you, ignore it.</td></tr></table>
+
+Then, run this command, replacing `<fields>` with your own names:
+```
+    $ heroku python manage.py import_tournament <yourdatadirectoryname> --slug <slug> --name <Your Awesome Tournament> --short-name <Awesome>
 ```
 
 ## Addons
