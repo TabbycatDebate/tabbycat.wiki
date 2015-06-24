@@ -15,3 +15,4 @@
 * [[Team standings rules]]
 * [[Tournament data importers]]
 * [[Adjudicator allocation]]
+* [[Adjudicator feedback]]
