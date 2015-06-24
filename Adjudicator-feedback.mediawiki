@@ -9,6 +9,8 @@ Most of what you need to know is explained on that page. The only tricky part is
 * '''text:''' for short-answer text answers.
 * '''textbox:''' for long-answer text answers, like generic comments fields.
 
+You need to write your questions so that each of them fits into one of these categories. For example, rating scales will generally use ''integer'' or ''float'', and any long-answer field will generally use ''textbox''.
+
 {|
 |-
 | '''boolean''' fields that only support ''yes'' or ''no'' (and not ''not sure'') currently aren't supported.
