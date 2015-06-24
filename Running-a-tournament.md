@@ -23,7 +23,7 @@ This is all done from an admin interface (*i.e.*, by the tab director or adjudic
 
         <div>If you <em>do</em> find something wrong with a draft draw, the only remedy is to edit the database directly. See [[Draw generation#what-do-i-do-if-the-draw-looks-wrong]] for instructions.</div></td></tr></table>
 
-3. **Allocate adjudicators.** Click **Edit adjudicators** and allocate adjudicators. It's a good idea to save periodically, in case something goes wrong or you want to revert.
+3. After the draft draw has been confirmed, it will show the confirmed draw page. Click **Edit adjudicators** and allocate adjudicators. It's a good idea to save periodically, in case something goes wrong or you want to revert.
 
 ## Releasing the draw
 Once you're happy with your adjudicator allocation, you're ready to start the round.
