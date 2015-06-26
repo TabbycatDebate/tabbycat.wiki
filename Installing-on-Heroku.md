@@ -32,7 +32,7 @@ Now, run the script to deploy the app to Heroku. Replace `<yourappname>` with yo
 ```
 * This script has other options that you might find useful. Run `python deploy_heroku.py --help` for details.
 
-<table><tr><td><b>Note:</b> If you'd prefer to import tournament data locally and push the database to Heroku using <a href="https://devcenter.heroku.com/articles/heroku-postgresql#pg-push"><code>heroku pg:push</code></a>, use the <code>--no-init-db</code> option. to prevent <code>deploy_heroku.py</code> from running initial migrations on the database.</td></tr></table>
+<table><tr><td><b>Note:</b> If you'd prefer to import tournament data locally and push the database to Heroku using <a href="https://devcenter.heroku.com/articles/heroku-postgresql#pg-push"><code>heroku pg:push</code></a>, use the <code>--no-init-db</code> option to prevent <code>deploy_heroku.py</code> from running initial migrations on the database.</td></tr></table>
 <table><tr><td><b>Note:</b> If this isn't your first tournament, the <code>heroku</code> Git remote might already be pointing to your first tournament. In this case, you should use the <code>--git-remote &lt;new_remote_name&gt;</code> option to get the script to create a new git remote for you, so you can use it in step 4.</td></tr></table>
 
 When this script finishes, it will open the app in your browser. It should look something like this:
@@ -58,7 +58,7 @@ Then, run this command, replacing `<fields>` with your own names:
 
 ## Addons
 
-For Australs 2014, we found that the `hobby-basic` plan of Heroku Postgres didn't allow enough rows, so we upgraded to `hobby-dev`, which was enough (and costs a few dollars). At the end of the tournament, we had about 20,000 rows. For similar-sized tournaments (84 teams, 8 prelim rounds), you'll probably find about the same. If you're not sure, you can always start at `hobby-basic`&mdash;just be prepared to [upgrade](https://devcenter.heroku.com/articles/upgrade-heroku-postgres-with-pgbackups) during the tournament if you run close to capacity.
+For Australs 2014, we found that the `hobby-dev` plan of Heroku Postgres didn't allow enough rows, so we upgraded to `hobby-basic`, which was enough (and costs a few dollars). At the end of the tournament, we had about 20,000 rows. For similar-sized tournaments (84 teams, 8 prelim rounds), you'll probably find about the same. If you're not sure, you can always start at `hobby-dev`&mdash;just be prepared to [upgrade](https://devcenter.heroku.com/articles/upgrade-heroku-postgres-with-pgbackups) during the tournament if you run close to capacity.
 
 ## Custom domain name
 
