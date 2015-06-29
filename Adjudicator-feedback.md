@@ -22,7 +22,7 @@ Most of what you need to know is explained in help text on that page. Some more 
 * **min_value** and **max_value** specify the minimum and maximum allowable values in the field. Mandatory for "integer scale" types and optional for "integer (textbox)" and "float" types.
 * **choices** is used with "select one" and "select multiple" types, and is a `//`-delimited list of possible answers, *e.g.* `biased//clear//concise//rambly//attentive//inattentive`
 * **required** specifies whether users must fill out the field before clicking "submit".
-    * The exception to this the "checkbox" type. For checkboxes, "required" means that the user cannot submit the form unless the box is checked. Think of it like an "I agree to the terms" checkbox. This isn't a deliberate design decision&mdash;it's just a quirk of how checkboxes work on web forms.
+    * The exception to this is the "checkbox" type. For checkboxes, "required" means that the user cannot submit the form unless the box is checked. Think of it like an "I agree to the terms" checkbox. This isn't a deliberate design decision&mdash;it's just a quirk of how checkboxes work on web forms.
 
 ### Want for another answer type?
 If the above answer types don't cover your needs, please [contact us](https://github.com/czlee/tabbycat#licensing-development-and-contact). If it's easy enough to add your requested type and if give us enough notice, we'll gladly add it for you. We should warn you though: we don't intend to develop Tabbycat feedback into a fully-fledged [SurveyMonkey](http://www.surveymonkey.com/) or [Google Forms](https://www.google.com/forms/about/)-style system. If your request amounts to this, we suggest using a third-party system.
