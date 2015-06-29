@@ -24,6 +24,11 @@ Most of what you need to know is explained in help text on that page. Some more 
 * **required** specifies whether users must fill out the field before clicking "submit".
     * The exception to this the "checkbox" type. For checkboxes, "required" means that the user cannot submit the form unless the box is checked. Think of it like an "I agree to the terms" checkbox. This isn't a deliberate design decision&mdash;it's just a quirk of how checkboxes work on web forms.
 
+### Want for another answer type?
+If the above answer types don't cover your needs, please [contact us](https://github.com/czlee/tabbycat#licensing-development-and-contact). If it's easy enough to add your requested type and if give us enough notice, we'll gladly add it for you. We should warn you though: we don't intend to develop Tabbycat feedback into a fully-fledged [SurveyMonkey](http://www.surveymonkey.com/) or [Google Forms](https://www.google.com/forms/about/)-style system. If your request amounts to this, we suggest using a third-party system.
+
+As a guide, a type is "easy enough to add" if you can imagine easily how to implement it using standard web page elements, and it requires only basic structure encompassing only a single question.
+
 ## Different questionnaires
 Tabbycat allows you to specify two questionnaires: team-on-orallist, and adjudicator-on-adjudicator. You must specify in each question whether to include the question in each questionnaire.
 
