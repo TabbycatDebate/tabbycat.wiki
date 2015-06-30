@@ -26,7 +26,7 @@ Then navigate to your new directory:
 <table><tr><td>If this is your second time creating a Tabbycat instance on Heroku from this computer, you don't need to clone the repository a second time. Just run <code>git pull</code> to update the code to the latest version, and press ahead to step 3: Deploy to Heroku.</td></tr></table>
 
 #### 3. Deploy to Heroku.
-Now, run the script to deploy the app to Heroku. Replace `<yourappname>` with your preferred URL. Your website will be at *<yourappname>.herokuapp.com*.
+Now, run the script to deploy the app to Heroku. Replace `<yourappname>` with your preferred URL. Your website will be at *&lt;yourappname&gt;.herokuapp.com*.
 ```
     $ python deploy_heroku.py <yourappname>
 ```
