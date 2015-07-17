@@ -22,13 +22,13 @@ We've written a management command called `import_tournament` to help automate t
 1. Copy and rename the ```data/demo``` folder
 2. See the CSV files in the new folder, and add/replace the data as per your tournament. Note that the institutions (*i.e.* first column) in the ```speakers.csv``` and ```adjudicators.csv``` files must match the institutions in the second column of the ```institutions.csv``` file. And that all CSV files must end with a blank line.
 3. Use this command, replacing `YOUR_DATA_DIR` with your new folder's name. (Square brackets indicate optional arguments; if you use them, omit the square brackets. All of them relate to the name of your tournament.)
-```
-$ ./manage.py import_tournament YOUR_DATA_DIR [--slug SLUG] [--short-name SHORT_NAME] [--name FULL_NAME]
-```
-This script has a number of options. They're worth taking a look at before you run the script. For details, see:
-```
-$ ./manage.py import_tournament --help
-```
+   ```
+   $ ./manage.py import_tournament YOUR_DATA_DIR [--slug SLUG] [--short-name SHORT_NAME] [--name FULL_NAME]
+   ```
+   This script has a number of options. They're worth taking a look at before you run the script. For details, see:
+   ```
+   $ ./manage.py import_tournament --help
+   ```
 
 4. Assuming the command completes successfully without errors, you should double check the data in the Django interface, as described above in *Manual setup.* In particular you should check that the *Rounds* have the correct draw types and that silent rounds have been marked correctly.
 
