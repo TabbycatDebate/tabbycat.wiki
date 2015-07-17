@@ -19,42 +19,23 @@ For sufficiently small tournaments, you might just choose to edit the database v
 
 We've written a management command called `import_tournament` to help automate the tournament set-up. The script, however, is neither foolproof nor comprehensive, so you might find you need to modify things slightly if your tournament structure is different from ours. Be prepared to try this a few times to get it to work. Nonetheless, this is probably the fastest way to set up a tournament.
 
-1. Copy and rename the ```data/dummy``` folder
-2. See the CSV files in the new folder, and add/replace the data as per your tournament. Note that the institutions (*i.e.* first column) in the ```speakers.csv``` and ```adjudicators.csv``` files must match the institutions in the second columnof the ```institutions.csv``` file. And that all CSV files must end with a blank line.
-3. Use this command, replacing 'dummy' with your new folder's name and '7' with the number of rounds in your tournament:
-
-        $ ./manage.py import_tournament dummy 7 no
+1. Copy and rename the ```data/demo``` folder
+2. See the CSV files in the new folder, and add/replace the data as per your tournament. Note that the institutions (*i.e.* first column) in the ```speakers.csv``` and ```adjudicators.csv``` files must match the institutions in the second column of the ```institutions.csv``` file. And that all CSV files must end with a blank line.
+3. Use this command, replacing `YOUR_DATA_DIR` with your new folder's name. (Square brackets indicate optional arguments; if you use them, omit the square brackets. All of them relate to the name of your tournament.)
+```
+$ ./manage.py import_tournament YOUR_DATA_DIR [--slug SLUG] [--short-name SHORT_NAME] [--name FULL_NAME]
+```
+This script has a number of options. They're worth taking a look at before you run the script. For details, see:
+```
+$ ./manage.py import_tournament --help
+```
 
 4. Assuming the command completes successfully without errors, you should double check the data in the Django interface, as described above in *Manual setup.* In particular you should check that the *Rounds* have the correct draw types and that silent rounds have been marked correctly.
 
-### Using `import_tournament` on a Heroku setup
+### Pushing a database to Heroku
+The `import_tournament` script can be run on Heroku directly; you just need to commit and push your new data directory to your server first. See [[Installing on Heroku]] for details. If you have a local installation ready, you might like to iron out all the errors in your data until you can import locally without error, before pushing your data files to your server to be imported there.
 
-At present the `import_tournament` script does not work on Heroku. For now, if you want to automate the import process, do as follows:
+If you want to import locally and push the database to the server, you can use the [`heroku pg:push`](https://devcenter.heroku.com/articles/heroku-postgresql#pg-push) command. We assume that, if you want to use this method, you know what you're doing or are comfortable reading the Heroku documentation to find out. We're happy to help if you have questions about this, but for most tournaments, committing the data to the server and running the script on the server directly will be easier.
 
-1. Install Tabbycat locally (if you haven't already). Note: this folder's name is used for URLS; it should only contain lower case letters along with _'s and -'s (do not use spaces).
-
-2. Use the `import_tournament` command, as above.
-
-3. Deploy to Heroku as per [[Installing on Heroku]], but skip running the lines with `manage.py` in them.
-
-4. Find the name of your Heroku database (it will look something like `HEROKU_POSTGRESQL_NAVY_URL`) using:
-
-        $ heroku pg:psql
-
-5. Use [`pg:push`](https://devcenter.heroku.com/articles/heroku-postgresql#pg-push) to copy your local database to Heroku.
-
-        $ heroku pg:push YOUR_LOCAL_DATABASE_NAME YOUR_HEROKU_DATABASE_NAME --app YOUR_APP_NAME
-
-    * `YOUR_LOCAL_DATABASE_NAME` is the name of your local database.
-    * `YOUR_HEROKU_DATABASE_NAME` is the name of the Heroku database you just found in step 4.
-    * `YOUR_APP_NAME` is the subdomain of your app at its Heroku URL.
-
-    You might need to add `PGUSER=username` to the beginning of the line (`PGUSER=username heroku...`) if the Postgres owner of the database isn't your normal account.
-
-## Writing your own script
-
-If you find the `import_tournament` script requires too much modification, you might write your own script. You could follow _[import_tournament.py](https://github.com/czlee/tabbycat/blob/master/debate/management/commands/import_tournament.py)_ as an example, or there are also examples elsewhere in the _data_ directory.
-
-If you add yours to _debate/management/commands_, then it must follow [Django's guidelines for custom management commands](https://docs.djangoproject.com/en/dev/howto/custom-management-commands/) and is run using `./manage.py`. If you add yours to the _data_ directory, then you just run it using `python`.
-
-If you're familiar with Python and Django, this is less work than it sounds like, mainly because you don't have to foolproof the scripts so can code fast and loose. We recommend importing from CSV files and using Python's [csv module](https://docs.python.org/2/library/csv.html). But there is something of a learning curve—for example, you'll naturally have to familiarize yourself with the models in _[debate/models.py](https://github.com/czlee/tabbycat/blob/master/debate/models.py)_ to do this.
+## Writing your own importer
+If our suggested file formats cause you headaches, it might be easier to write your own importer. We have a generic importer framework that should make this easier, so for some tournaments it might (very conceivably) be faster to write your own importer to conform to your data, than it is to make your data conform to our importer. You need a background in Python in order to do this. For more details, see [[Tournament data importers]].
