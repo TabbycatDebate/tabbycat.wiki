@@ -16,19 +16,19 @@ If you don't already have it, go to https://toolbelt.heroku.com/ and install Her
 
 #### 2. Clone the Git repository.
 You first need to clone the Git repository to your computer. Open **Command Prompt** (Windows) or **Terminal** (Linux, Mac OS). Navigate to an appropriate directory on your computer using `cd` (creating directories using `mkdir` as appropriate), then run this command (without the `$` sign):
-
-    $ git clone https://github.com/czlee/tabbycat.git
-
+```
+$ git clone https://github.com/czlee/tabbycat.git
+```
 Then navigate to your new directory:
-
-    $ cd tabbycat
-
+```
+$ cd tabbycat
+```
 <table><tr><td>If this is your second time creating a Tabbycat instance on Heroku from this computer, you don't need to clone the repository a second time. Just run <code>git pull</code> to update the code to the latest version, and press ahead to step 3: Deploy to Heroku.</td></tr></table>
 
 #### 3. Deploy to Heroku.
 Now, run the script to deploy the app to Heroku. Replace `<yourappname>` with your preferred URL. Your website will be at *&lt;yourappname&gt;.herokuapp.com*.
 ```
-    $ python deploy_heroku.py <yourappname>
+ $ python deploy_heroku.py <yourappname>
 ```
 * This script has other options that you might find useful. Run `python deploy_heroku.py --help` for details.
 
@@ -44,8 +44,8 @@ In order to use the `import_tournament` command directly on the server, your dat
 1. Place your CSV files in `data/yourtournamentname`, as described in [[Importing initial data]].
 2. Commit and push:
 ```
-    $ git commit -am"Add data for <yourtournamentname>"
-    $ git push heroku master
+$ git commit -am"Add data for <yourtournamentname>"
+$ git push heroku master
 ```
 <table><tr><td><b>Note:</b> If you use <code>--git-remote</code> in step 3 to create your own Git remote, you should use that remote name instead of <code>heroku</code> in the last command above.
 
@@ -53,7 +53,7 @@ You might like to create a new branch to keep this data off your master branch. 
 
 Then, run this command, replacing `<fields>` with your own names:
 ```
-    $ heroku python manage.py import_tournament <yourdatadirectoryname> --slug <slug> --name <Your Awesome Tournament> --short-name <Awesome>
+$ heroku python manage.py import_tournament <yourdatadirectoryname> --slug <slug> --name <Your Awesome Tournament> --short-name <Awesome>
 ```
 
 ## Addons
