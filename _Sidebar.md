@@ -17,4 +17,5 @@
 [[Team standings rules]]<br />
 [[Tournament data importers]]<br />
 [[Adjudicator allocation]]<br />
-[[Adjudicator feedback]]
+[[Adjudicator feedback]]<br />
+[[Semantic versioning convention]]
