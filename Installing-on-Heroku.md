@@ -14,7 +14,7 @@ If you don't already have it, go to https://toolbelt.heroku.com/ and install Her
 
 (To our knowledge, there's no way to install Tabbycat without Heroku Toolbelt, because you need it in order to initialize the database.)
 
-#### 2. Clone the Git repository.
+#### 2. Clone the Git repository
 You first need to clone the Git repository to your computer. Open **Command Prompt** (Windows) or **Terminal** (Linux, Mac OS). Navigate to an appropriate directory on your computer using `cd` (creating directories using `mkdir` as appropriate), then run this command (without the `$` sign):
 ```
 $ git clone https://github.com/czlee/tabbycat.git
@@ -25,7 +25,7 @@ $ cd tabbycat
 ```
 <table><tr><td>If this is your second time creating a Tabbycat instance on Heroku from this computer, you don't need to clone the repository a second time. Just run <code>git pull</code> to update the code to the latest version, and press ahead to step 3: Deploy to Heroku.</td></tr></table>
 
-#### 3. Deploy to Heroku.
+#### 3. Deploy to Heroku
 Now, run the script to deploy the app to Heroku. Replace `<yourappname>` with your preferred URL. Your website will be at *&lt;yourappname&gt;.herokuapp.com*.
 ```
  $ python deploy_heroku.py <yourappname>
@@ -38,7 +38,7 @@ Now, run the script to deploy the app to Heroku. Replace `<yourappname>` with yo
 When this script finishes, it will open the app in your browser. It should look something like this:
 ![Tabbycat bare screenshot](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/tabbycat-bare.png)
 
-#### 4. Import tournament data.
+#### 4. Import tournament data
 In order to use the `import_tournament` command directly on the server, your data also needs to be on the server. The best way to get this data on to the server is to make a Git commit and `git push` it to the server.
 
 1. Place your CSV files in `data/yourtournamentname`, as described in [[Importing initial data]].
