@@ -10,3 +10,5 @@ We follow [Semantic Versioning](http://semver.org/). That said, since this is en
  - **Tournament data importer, including tournament configuration**
     - if files that used to work would no longer work. 
     - However, with tournament configuration, I'd imagine that Tabbycat could in most cases detect deprecated settings and interpret them in any new framework with a warning message.
+
+Starting from version 0.7.0, we use code names for versions, being breeds of cats in alphabetical order.
