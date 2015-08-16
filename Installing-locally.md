@@ -50,11 +50,13 @@ The project depends on having Python 2.7, pip, virtualenv, Git, PostgreSQL, and 
 
             $ ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install -r requirements_common.txt
 
-7. If you like, you can do steps 7 and 8 in a new shell while the installation in step 6 is in progress. If you haven't already got one, create a blank database.
+7. If you like, you can do steps 7 and 8 in a new shell while the installation in step 6 is in progress.
+
+   If you haven't already got one, create a blank database.
 
         $ createdb YOUR_DATABASE_NAME
 
-   (If you've created a separate PostgresQL account for the database, you might precede this with `PGUSER=...`.)
+   (If you've created a separate PostgresQL account for the database, you might precede this with `PGUSER=<username>` or use `-U <username>` option.)
 
 8. Copy ```local_settings.example``` to ```local_settings.py``` and edit the settings in the `DATABASES` dictionary to match your database setup and the details of your blank database.  You most likely need to set `'NAME'`, `'USER'` and `'PASSWORD'`, to `YOUR_DATABASE_NAME`, your PostgresQL username and password respectively.
 
