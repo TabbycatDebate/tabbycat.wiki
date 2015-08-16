@@ -28,19 +28,19 @@ The project depends on having Python 2.7, pip, virtualenv, Git, PostgreSQL, and 
 
         $ git clone https://github.com/czlee/tabbycat.git
 
-2. Create a virtualenv in the project's root directory:
+3. Create a virtualenv in the project's root directory:
 
         $ virtualenv venv
 
-3. Activate the virtualenv. Note that you'll need to activate the venv this way **each time** you want to run the project.
+4. Activate the virtualenv. Note that you'll need to activate the venv this way **each time** you want to run the project.
 
         $ source venv/bin/activate
 
-4. Upgrade to the latest version of the pip installer:
+5. Upgrade to the latest version of the pip installer:
 
         $ pip install --upgrade pip
 
-5. Install the project's requirements. Note this requires an internet connection and can take some time:
+6. Install the project's requirements. Note this requires an internet connection and can take some time:
 
         $ pip install -r requirements_common.txt
 
@@ -50,15 +50,15 @@ The project depends on having Python 2.7, pip, virtualenv, Git, PostgreSQL, and 
 
             $ ARCHFLAGS=-Wno-error=unused-command-line-argument-hard-error-in-future pip install -r requirements_common.txt
 
-6. If you haven't already got one, create a blank database.
+7. If you like, you can do steps 7 and 8 in a new shell while the installation in step 6 is in progress. If you haven't already got one, create a blank database.
 
         $ createdb YOUR_DATABASE_NAME
 
    (If you've created a separate PostgresQL account for the database, you might precede this with `PGUSER=...`.)
 
-7. Copy ```local_settings.example``` to ```local_settings.py``` and edit the settings in the `DATABASES` dictionary to match your database setup and the details of your blank database.  You most likely need to set `'NAME'`, `'USER'` and `'PASSWORD'`, to `YOUR_DATABASE_NAME`, your PostgresQL username and password respectively.
+8. Copy ```local_settings.example``` to ```local_settings.py``` and edit the settings in the `DATABASES` dictionary to match your database setup and the details of your blank database.  You most likely need to set `'NAME'`, `'USER'` and `'PASSWORD'`, to `YOUR_DATABASE_NAME`, your PostgresQL username and password respectively.
 
-8. Sync and migrate the database:
+9. Sync and migrate the database:
 
         $ dj makemigrations debate
         $ dj migrate
@@ -66,11 +66,11 @@ The project depends on having Python 2.7, pip, virtualenv, Git, PostgreSQL, and 
 
    It's okay if the last line fails because something "already exists".
 
-9. Start the local server using:
+10. Start the local server using:
 
         $ dj runserver
 
-10. Open the site up by visiting [127.0.0.1:8000](http://127.0.0.1:8000/)
+11. Open the site up by visiting [127.0.0.1:8000](http://127.0.0.1:8000/)
 
 Naturally, your database is probably currently empty, so proceed to [[importing initial data]].
 
