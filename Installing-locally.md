@@ -1,13 +1,19 @@
-You should use a local install for
-* trying out the software for the first time,
-* development, and
-* if you like, running a small-scale, non-high-risk operation without a public interface.
+## What is a local install and should I use one?
 
-You need at least a passing familiarity with command-line interfaces to do this comfortably. We'll talk you through the rest.
+Tabbycat is a web-based system: it's designed to run as a web site. However, instead of installing it on a web server, you can get your computer to act like a web server, serving web pages to yourself.
 
-We know that this works on Linux and OS X. We haven't tried Windows, though in principle there should be a way, possibly just not the same as the instructions we give below.
+You should use a local install if:
+* you're trying out the software for the first time
+* you're involved in developing Tabbycat
+* you won't have access to the internet at your tournament, or internet access will be flaky
+* your tournament is small and doesn't require a public interface
 
 If you want to run Tabbycat on an internet-accessible site, have a look at [[Installing on Heroku]].
+
+## Requisite technical knowledge
+You need at least a passing familiarity with command-line interfaces to do this comfortably. We'll talk you through the rest.
+
+This page lists instructions for **Linux** and **OS X**. Chuan-Zheng's figured out how to do it on Windows, and is in the process of writing up instructions.
 
 ## Dependencies
 
