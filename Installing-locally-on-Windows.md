@@ -4,15 +4,16 @@ Before you start, be sure to read our general information on [[local installatio
 
 You need to be familiar with command-line interfaces to get through this comfortably. While a background in the specific tools (Python, *etc.*) we use will make things easier for you, it's not necessary: we'll talk you through the rest. You just need to be prepared to bear with us.
 
-In these instructions, we'll use Windows PowerShell, which comes with every installation of Windows (since XP). The easiest way to find it (on Windows 7 and later) is to search for it in your Start Menu.
+In these instructions, we'll use **Windows PowerShell**, a command-line interface that comes with every installation of Windows (since XP). The easiest way to find it (on Windows 7 and later) is to search for it in your Start Menu.
 
-## Installing dependencies
+<table><tr><td><i>Advanced users: Tabbycat is a Django project, so can be installed in any manner that Django projects can normally be installed. For example, if you prefer some SQL system other than PostgreSQL, you can use it so long as it's Django-compatible. Just be aware that we might not have tried it.</i></td></tr></table>
+
+## 1. Install dependencies
 First, you need to install all of the software on which Tabbycat depends.
 
-### Git
-[**Follow this link**, and install GitHub for Windows](https://help.github.com/articles/set-up-git/).
+### 1(a). Python
+>*Python is a popular programming language, and the language in which the core of Tabbycat is coded.*
 
-### Python
 [**Follow this link**, and download and install Python 2.7](https://www.python.org/downloads/release/python-2710/). Take note of the following:
 * Which link should I click?
     * If you have 32-bit Windows, choose the "Windows x86 MSI installer".
@@ -32,7 +33,44 @@ To check that Python is installed correctly, open Windows PowerShell, type "`pyt
 * Your installation directory must not have any spaces in it. The default install directory is `C:\Python27`, so yours is probably there. But it's not allowed to be in, for example, `C:\Program Files\Python27`.
 * The following must be part of your `PATH` environment variable: `C:\Python27;C:\Python27\Scripts`.
 
-### Setuptools, Pip and Virtualenv
+### 1(b). Setuptools, pip and virtualenv
+>*Setuptools, pip and virtualenv are all tools that sit on top of Python, helping you manage your Python environment. Strictly speaking, you only really need virtualenv, but the easiest way to install virtualenv is by using pip, and the easiest way to get pip is by using setuptools.*
 
+1. To install **setuptools**, open a PowerShell with administrator privileges. To do this, right-click PowerShell in the start menu and click "Run as administrator". In the shell, run this command (not including the `>`):
 
-### PostgresQL
+   `> (Invoke-WebRequest https://bootstrap.pypa.io/ez_setup.py).Content | python -`
+
+   For alternatives, see [this page](https://pypi.python.org/pypi/setuptools) for more information.
+
+   (You can do the rest in a normal PowerShell, without administrator privileges.)
+
+2. To install **pip**, run
+
+   `> easy_install pip`
+
+3. To install **virtualenv**, run
+
+   `> pip install virtualenv`
+
+### 1(c). PostgreSQL
+>*PostgreSQL is a database management system.*
+
+[**Follow this link** to the PostgreSQL downloads page](http://www.postgresql.org/download/windows/), then follow the link through to EnterpriseDB to download and install the latest version of PostgreSQL.
+
+## 2. Get the source code
+There are two ways to get the source code: by using Git, or by downloading a release zip file. If you can, we encourage you to use Git. It'll be easier to keep up to date with Tabbycat and to deploy to a Heroku installation later. However, Git can be confusing for first-timers, so if you just want to get going, the zip file will do fine.
+
+### Option 1: Clone the Git repository
+>*Git is a revision control system widely used in software development.*
+
+1. If you don't already have Git, [**follow this link**, and install GitHub for Windows](https://help.github.com/articles/set-up-git/).
+2. [Click here to **clone the repository** in your GitHub desktop client](github-windows://openRepo/https://github.com/czlee/tabbycat). That link will ask to open an external application, namely GitHub.
+
+<table><tr><td>Note: The link above is the same one as the "Clone in Desktop" link on the right-hand side of the <a href="https://github.com/czlee/tabbycat/">repository home page</a>.</td></tr></table>
+
+<table><tr><td><i>Advanced users: Cloning from the command line works too. Also, if you have a GitHub account, you might like to fork the repository first, to give yourself a little more freedom.</td></tr></table>
+
+### Option 2: Download a release package
+1. [**Follow this link** to our release packages page](https://github.com/czlee/tabbycat/releases).
+2. Download the latest .zip file (or .tar.gz if you prefer).
+3. Extract all files in it to a folder of your choice.
