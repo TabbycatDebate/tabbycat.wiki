@@ -27,7 +27,7 @@ Note: If you're expecting not to have reliable internet access, be sure to have 
 
 ### Running a small, isolated network
 
-Running a local install doesn't have you mean you don't get the benefits of multi-computer data entry! Your computer is running a web server, and it can serve other computers too. You can do this even if you don't have internet access: all you need  We did this at Victoria Australs 2012.
+Running a local install doesn't have you mean you don't get the benefits of multi-computer data entry! Your computer is running a web server, and it can serve other computers too. You can do this even if you don't have internet access: all you need is a router that you can use to connect a few computers together. We did this at Victoria Australs 2012.
 
 We don't provide detailed instructions for this; we leave it for advanced users to set up themselves. As a rough guide:
 - You need to pass in the IP address and port to the `runserver` command, for example,
