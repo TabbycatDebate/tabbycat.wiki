@@ -72,7 +72,7 @@ There are two ways to get the source code: by using Git, or by downloading a rel
 1. If you don't already have Git, [**follow this link**, and install GitHub for Windows](https://help.github.com/articles/set-up-git/).
 2. [Click here to **clone the repository** in your GitHub desktop client](github-windows://openRepo/https://github.com/czlee/tabbycat). That link will ask to open an external application, namely GitHub.
 
-<table><tr><td>Note: The link above is the same one as the "Clone in Desktop" link on the right-hand side of the <a href="https://github.com/czlee/tabbycat/">repository home page</a>.</td></tr></table>
+<table><tr><td>Note: The link above is the same one as the <img src="https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/installation/github-clone-in-desktop.png" alt="Clone in Desktop" /> link on the right-hand side of the <a href="https://github.com/czlee/tabbycat/">repository home page</a>.</td></tr></table>
 
 <table><tr><td><i>Advanced users: Cloning from the command line works too. Also, if you have a GitHub account, you might like to fork the repository first, to give yourself a little more freedom.</td></tr></table>
 
