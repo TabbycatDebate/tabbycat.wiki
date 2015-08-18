@@ -29,7 +29,7 @@ Note: If you're expecting not to have reliable internet access, be sure to have 
 Running a local installation doesn't have you mean you don't get the benefits of multi-computer data entry! Your computer is running a web server, and it can serve other computers too. You can do this even if you don't have internet access: all you need is a router that you can use to connect a few computers together. We did this at Victoria Australs 2012.
 
 We don't provide detailed instructions for this; we leave it for advanced users to set up themselves. As a rough guide:
-- You need to pass in your computer's network-facing IP address and port to the `runserver` command, for example,
+- You need to pass in your computer's IP address and port to the `runserver` command, for example, if your computer (the one acting as a server) is 196.168.0.2 and you want to run it on port 8000:
   ```
   dj runserver 192.168.0.2:8000
   ```
