@@ -9,7 +9,6 @@ In effect, you are getting your computer to behave like a web server. For this r
 ## Should I use a local installation, or one on the internet?
 
 You should use a local installation if:
-* you're trying out the software for the first time
 * you won't have access to the internet at your tournament, or internet access will be flaky
 * your tournament is small, doesn't require a public interface and you have a good technical background
 * you're involved in or interested in developing Tabbycat
