@@ -1,6 +1,6 @@
 Before you start, be sure to read our general information on [[local installations]] to help you understand what's going on.
 
-## Requisite technical knowledge
+## Requisite technical background
 
 You need to be familiar with command-line interfaces to get through this comfortably. While a background in the specific tools (Python, *etc.*) we use will make things easier for you, it's not necessary: we'll talk you through the rest. You just need to be prepared to bear with us. It'll take a while the first time, but it gets easier after that.
 
