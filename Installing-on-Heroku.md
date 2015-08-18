@@ -1,13 +1,15 @@
 When running Tabbycat on the internet, we set it up on [Heroku](http://www.heroku.com/). The project is set up to be good to go on Heroku, and it works well for us, so if you'd like to run it online, we recommend that you do the same. Naturally, this requires you to have a Heroku account.
 
+If you're just trying Tabbycat out for the first time or don't need internet accessibility, you might consider installing locally ([[Linux, OS X|installing locally on Linux or OS X]], [[Windows|installing locally on Windows]]).
+
+## Requisite technical background
+
 You need to have at least a passing familiarity with command-line interfaces to get through this. We'll talk you through the rest.
 
-If you're just trying Tabbycat out for the first time or don't need internet accessibility, you might consider installing locally ([[Linux, OS X|installing locally on Linux or OS X]], [[Windows|installing locally on Windows]]).
+<table><tr><td><i>Advanced users: Tabbycat is a Django project. As such, it can be installed on any web platform that supports Django, using any SQL system that Django supports. If you have some other means of running Django projects, there's no reason known to us why it wouldn't work, though of course different platforms may require different file structures.</i></td></tr></table>
 
 ## Installation instructions
 This isn't necessarily the only way to install Tabbycat, it's just a way that we know works. (If you're familiar with Heroku and Git, then we trust you'll know what you're doing.) We've tested it successfully on Windows, Linux and Mac OS.
-
-<table><tr><td>You don't need to [[install locally|local installations]] if you are just going to be running the tournament online.</td></tr></table>
 
 #### 1. Install Heroku Toolbelt
 If you don't already have it, go to https://toolbelt.heroku.com/ and install Heroku Toolbelt.
