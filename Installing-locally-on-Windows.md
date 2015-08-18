@@ -89,6 +89,7 @@ There are two ways to get the source code: by using Git, or by downloading a rel
 3. Fill in the New Login Role box as follows (everything not listed below can be left as-is):
    - In the **Properties** tab, in **Role Name**, choose a user account name.
    - In the **Definition** tab, choose a **Password** and type it in **Password (again)**.
+
    Then click OK.
 4. Right-click Databases, and click "New Database…"
   
@@ -96,6 +97,7 @@ There are two ways to get the source code: by using Git, or by downloading a rel
 5. Fill in the New Database box as follows (everything not listed below can be left as-is):
    - In the **Properties** tab, in **Name**, choose a database name (with no spaces in it).
    - In the **Properties** tab, in **Owner**, type the name of the login role you just created.
+
    Then click OK.
 
 ## 4. Install Tabbycat
