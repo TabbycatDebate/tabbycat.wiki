@@ -100,6 +100,8 @@ There are two ways to get the source code: by using Git, or by downloading a rel
 
    Then click OK.
 
+<table><tr><td>Every instance of Tabbycat requires its own database. However, you can use the same login role for all (or some) of them. Just don't use the "postgres" role—it's a security risk to use this to run a website from this account.</td></tr></table>
+
 ## 4. Install Tabbycat
 Almost there!
 
