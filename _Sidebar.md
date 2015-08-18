@@ -1,8 +1,10 @@
 **[[Home]]**
 
 **Practical stuff**<br />
-[[Installing locally]]<br />
 [[Installing on Heroku]]<br />
+[[Local installations]]<br />
+[[Installing locally on Windows]]<br />
+[[Installing locally on Linux or OS X]]<br />
 [[Importing initial data]]<br />
 [[At the start of a tournament]]<br />
 [[Running a tournament]]<br />
