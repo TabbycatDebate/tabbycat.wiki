@@ -2,9 +2,9 @@ Before you start, be sure to read our general information on [[local installatio
 
 ## Requisite technical knowledge
 
-You need to be familiar with command-line interfaces to get through this comfortably. While a background in the specific tools (Python, *etc.*) we use will make things easier for you, it's not necessary: we'll talk you through the rest. You just need to be prepared to bear with us.
+You need to be familiar with command-line interfaces to get through this comfortably. While a background in the specific tools (Python, *etc.*) we use will make things easier for you, it's not necessary: we'll talk you through the rest. You just need to be prepared to bear with us. It'll take a while the first time, but it gets easier after that.
 
-In these instructions, we'll use **Windows PowerShell**, a command-line interface that comes with every installation of Windows (since XP). The easiest way to find it (on Windows 7 and later) is to search for it in your Start Menu.
+In these instructions, we'll use **Windows PowerShell**, a command-line interface that comes with every installation of Windows (since XP). The easiest way to find it (on Windows 7 and later) is to search for it in your Start Menu. Every line in the instructions that begins with `>` is a command that you need to run in PowerShell, but without the `>`: that sign is a convention used in instructions to make it clear that it is a command you need to run.
 
 <table><tr><td><i>Advanced users: Tabbycat is a Django project, so can be installed in any manner that Django projects can normally be installed. For example, if you prefer some SQL system other than PostgreSQL, you can use it so long as it's Django-compatible. Just be aware that we might not have tried it.</i></td></tr></table>
 
@@ -38,7 +38,9 @@ To check that Python is installed correctly, open Windows PowerShell, type "`pyt
 
 1. To install **setuptools**, open a PowerShell with administrator privileges. To do this, right-click PowerShell in the start menu and click "Run as administrator". In the shell, run this command (not including the `>`):
 
-   `> (Invoke-WebRequest https://bootstrap.pypa.io/ez_setup.py).Content | python -`
+   ``` powershell
+   > (Invoke-WebRequest https://bootstrap.pypa.io/ez_setup.py).Content | python -
+   ```
 
    For alternatives, see [this page](https://pypi.python.org/pypi/setuptools) for more information.
 
@@ -46,11 +48,15 @@ To check that Python is installed correctly, open Windows PowerShell, type "`pyt
 
 2. To install **pip**, run
 
-   `> easy_install pip`
+   ``` powershell
+   > easy_install pip
+   ```
 
 3. To install **virtualenv**, run
 
-   `> pip install virtualenv`
+   ``` powershell
+   > pip install virtualenv
+   ```
 
 ### 1(c). PostgreSQL
 >*PostgreSQL is a database management system.*
@@ -96,23 +102,67 @@ There are two ways to get the source code: by using Git, or by downloading a rel
 Almost there!
 
 1. Open a Windows PowerShell with administrative privileges (by right-clicking Windows PowerShell in the Start Menu and clicking "Run as administrator". Then run this command (without the `>`):
-
    ``` powershell
    > Set-ExecutionPolicy RemoteSigned`
    ```
-
    Read the warning message, then type `y` to confirm.
 
-   <table><tr><td>This step allows you to run the `activate` script in step 3. If you don't do this, you'll get a security error. The effect of this command is to effect looser security restrictions on PowerShell scripts on your computer. For more information on what this means, why it's necessary and what the consequences are, see the note (in the box) in the <a href="https://virtualenv.pypa.io/en/latest/userguide.html#activate-script">virtualenv documentation</a>.</td></tr></table>
+   <table><tr><td>This step allows you to run the `activate` script in step 5. If you don't do this, you'll get a security error. The effect of this command is to effect looser security restrictions on PowerShell scripts on your computer. For more information on what this means, why it's necessary and what the consequences are, see the note (in the box) in the <a href="https://virtualenv.pypa.io/en/latest/userguide.html#activate-script">virtualenv documentation</a>.</td></tr></table>
 
 2. Close the administrator Windows Powershell, and open a normal one.
 
 3. In your normal PowerShell, navigate to the folder where you cloned/extracted Tabbycat. For example, if you installed it in `C:\Users\myusername\Documents\GitHub\tabbycat`, then run
-
    ``` powershell
    > Set-Location C:\Users\myusername\Documents\GitHub\tabbycat
    ```
 
-4. Start a new virtual environment. We suggest the name `venv`, though it can be any name you like:
+4. Start a new virtual environment. We suggest the name `venv`, though it can be any name you like.
+   ``` powershell
+   > virtualenv venv
+   ```
 
-   `> virtualenv venv`
+5. Run the `activate` script:
+   ``` powershell
+   > .\venv\Scripts\activate
+   ```
+
+6. Install Tabbycat's requirements.
+   ```
+   > pip install --upgrade pip
+   > easy_install http://www.stickpeople.com/projects/python/win-psycopg/2.6.1/psycopg2-2.6.1.win-amd64-py2.7-pg9.4.4-release.exe
+   > pip install -r requirements_common.txt
+   ```
+
+   <table><tr><td><i>Note: Because you're on Windows, the <code>psycopg2</code> package won't work. There is a good Windows version called <a href="http://www.stickpeople.com/projects/python/win-psycopg/">win-psycopg</a>, which we'll use instead. The purpose of the second line above is to install it, and therefore stop the third line from trying to install the Unix version.</i></td></tr></table>
+   <table><tr><td>You might be wondering: I thought I already installed the requirements. Why am I installing more? And the answer is: Before, you were installing the requirements to create a Python virtual environment for Tabbycat to live in. Now, you're <em>in</em> the virtual environment, and you're installing everything required for <em>Tabbycat</em> to operate.</td></tr></table>
+
+7. Initialize the database and create a user account for yourself.
+   ```
+   > dj makemigrations debate
+   > dj migrate
+   > dj createsuperuser
+   ```
+
+8. Start Tabbycat!
+   ```
+   > dj runserver
+   ```
+
+   It should show something like this:
+   ```
+   Performing system checks...
+   
+   System check identified no issues (0 silenced).
+   August 17, 2015 - 22:24:43
+   Django version 1.8.2, using settings 'settings'
+   Starting development server at http://127.0.0.1:8000/
+   Quit the server with CTRL-BREAK.
+   ```
+
+9. Open your browser and go to the URL printed above. (In the above example, it's http://127.0.0.1:8000/.) It should look something like this:
+
+   ![Bare Tabbycat installation](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/tabbycat-bare.png)
+
+   If it does, great! You've successfully installed Tabbycat.
+
+Naturally, your database is currently empty, so proceed to **[[importing initial data]]**.
