@@ -74,3 +74,45 @@ There are two ways to get the source code: by using Git, or by downloading a rel
 1. [**Follow this link** to our release packages page](https://github.com/czlee/tabbycat/releases).
 2. Download the latest .zip file (or .tar.gz if you prefer).
 3. Extract all files in it to a folder of your choice.
+
+## 3. Set up a new database
+1. Open the **pgAdmin** tool, which you installed as part of installing PostgreSQL. Log in using the password you set during installation.
+2. Right-click Login Roles, and click "New Login Role…"
+   
+   ![Where to find the New Login Role command](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/installation/pgadmin-new-login-role-menu.png)
+3. Fill in the New Login Role box as follows (everything not listed below can be left as-is):
+   - In the **Properties** tab, in **Role Name**, choose a user account name.
+   - In the **Definition** tab, choose a **Password** and type it in **Password (again)**.
+   Then click OK.
+4. Right-click Databases, and click "New Database…"
+  
+   ![Where to find the New Database command](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/installation/pgadmin-new-database-menu.png)
+5. Fill in the New Database box as follows (everything not listed below can be left as-is):
+   - In the **Properties** tab, in **Name**, choose a database name (with no spaces in it).
+   - In the **Properties** tab, in **Owner**, type the name of the login role you just created.
+   Then click OK.
+
+## 4. Install Tabbycat
+Almost there!
+
+1. Open a Windows PowerShell with administrative privileges (by right-clicking Windows PowerShell in the Start Menu and clicking "Run as administrator". Then run this command (without the `>`):
+
+   ``` powershell
+   > Set-ExecutionPolicy RemoteSigned`
+   ```
+
+   Read the warning message, then type `y` to confirm.
+
+   <table><tr><td>This step allows you to run the `activate` script in step 3. If you don't do this, you'll get a security error. The effect of this command is to effect looser security restrictions on PowerShell scripts on your computer. For more information on what this means, why it's necessary and what the consequences are, see the note (in the box) in the <a href="https://virtualenv.pypa.io/en/latest/userguide.html#activate-script">virtualenv documentation</a>.</td></tr></table>
+
+2. Close the administrator Windows Powershell, and open a normal one.
+
+3. In your normal PowerShell, navigate to the folder where you cloned/extracted Tabbycat. For example, if you installed it in `C:\Users\myusername\Documents\GitHub\tabbycat`, then run
+
+   ``` powershell
+   > Set-Location C:\Users\myusername\Documents\GitHub\tabbycat
+   ```
+
+4. Start a new virtual environment. We suggest the name `venv`, though it can be any name you like:
+
+   `> virtualenv venv`
