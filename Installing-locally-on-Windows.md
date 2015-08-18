@@ -34,4 +34,5 @@ To check that Python is installed correctly, open Windows PowerShell, type "`pyt
 
 ### Setuptools, Pip and Virtualenv
 
+
 ### PostgresQL
