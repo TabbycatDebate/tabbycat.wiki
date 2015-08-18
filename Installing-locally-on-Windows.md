@@ -123,19 +123,27 @@ Almost there!
    > virtualenv venv
    ```
 
-5. Run the `activate` script:
+5. Run the `activate` script. This puts you "into" the virtual environment.
    ``` powershell
    > .\venv\Scripts\activate
    ```
 
 6. Install Tabbycat's requirements.
+
+   If you installed **32-bit Python**:
+   ```
+   > pip install --upgrade pip
+   > easy_install http://www.stickpeople.com/projects/python/win-psycopg/2.6.1/psycopg2-2.6.1.win32-py2.7-pg9.4.4-release.exe
+   > pip install -r requirements_common.txt
+   ```
+   If you installed **64-bit Python**:
    ```
    > pip install --upgrade pip
    > easy_install http://www.stickpeople.com/projects/python/win-psycopg/2.6.1/psycopg2-2.6.1.win-amd64-py2.7-pg9.4.4-release.exe
    > pip install -r requirements_common.txt
    ```
 
-   <table><tr><td><i>Note: Because you're on Windows, the <code>psycopg2</code> package won't work. There is a good Windows version called <a href="http://www.stickpeople.com/projects/python/win-psycopg/">win-psycopg</a>, which we'll use instead. The purpose of the second line above is to install it, and therefore stop the third line from trying to install the Unix version.</i></td></tr></table>
+   <table><tr><td><i>Note: Because you're on Windows, the <code>psycopg2</code> package won't work. There is a good Windows version called <a href="http://www.stickpeople.com/projects/python/win-psycopg/">win-psycopg</a>, which we'll use instead. The purpose of the second line above is to install it, and therefore stop the third line—which installs everything—from trying to install the Unix version.</i></td></tr></table>
    <table><tr><td>You might be wondering: I thought I already installed the requirements. Why am I installing more? And the answer is: Before, you were installing the requirements to create a Python virtual environment for Tabbycat to live in. Now, you're <em>in</em> the virtual environment, and you're installing everything required for <em>Tabbycat</em> to operate.</td></tr></table>
 
 7. Initialize the database and create a user account for yourself.
