@@ -11,10 +11,10 @@ In effect, you are getting your computer to behave like a web server. For this r
 You should use a local install if:
 * you're trying out the software for the first time
 * you won't have access to the internet at your tournament, or internet access will be flaky
-* your tournament is small and doesn't require a public interface
+* your tournament is small, doesn't require a public interface and you have a good technical background
 * you're involved in or interested in developing Tabbycat
 
-If you want to run Tabbycat on an internet-accessible site, have a look at [[installing on Heroku]].
+In most cases, you'll want to run Tabbycat on an internet-accessible site. Have a look at [[installing on Heroku]] to see how.
 
 ## Okay, so how do I do it?
 Instructions are here:
