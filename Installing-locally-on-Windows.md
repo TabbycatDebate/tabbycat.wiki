@@ -1,6 +1,6 @@
 Before you start, be sure to read our general information on [[local installations]] to help you understand what's going on.
 
-# Table of Contents
+## Table of Contents
 
 * [Requisite technical background](#requisite-technical-background)
 * [1. Install dependencies](#1-install-dependencies)
@@ -13,7 +13,7 @@ Before you start, be sure to read our general information on [[local installatio
 * [3. Set up a new database](#3-set-up-a-new-database)
 * [4. Install Tabbycat](#4-install-tabbycat)
 
-# Requisite technical background
+## Requisite technical background
 
 You need to be familiar with command-line interfaces to get through this comfortably. While a background in the specific tools (Python, *etc.*) we use will make things easier for you, it's not necessary: we'll talk you through the rest. You just need to be prepared to bear with us. It'll take a while the first time, but it gets easier after that.
 
@@ -21,10 +21,10 @@ In these instructions, we'll use **Windows PowerShell**, a command-line interfac
 
 <table><tr><td><i>Advanced users: Tabbycat is a Django project, so can be installed in any manner that Django projects can normally be installed. For example, if you prefer some SQL system other than PostgreSQL, you can use it so long as it's Django-compatible. Just be aware that we might not have tried it.</i></td></tr></table>
 
-# 1. Install dependencies
+## 1. Install dependencies
 First, you need to install all of the software on which Tabbycat depends, if you don't already have it installed.
 
-## 1(a). Python
+### 1(a). Python
 >*Python is a popular programming language, and the language in which the core of Tabbycat is coded.*
 
 [**Follow this link**, and download and install Python 2.7](https://www.python.org/downloads/release/python-2710/). Take note of the following:
@@ -46,7 +46,7 @@ To check that Python is installed correctly, open Windows PowerShell, type "`pyt
 * Your installation directory must not have any spaces in it. The default install directory is `C:\Python27`, so yours is probably there. But it's not allowed to be in, for example, `C:\Program Files\Python27`.
 * The following must be part of your `PATH` environment variable: `C:\Python27;C:\Python27\Scripts`.
 
-## 1(b). Setuptools, pip and virtualenv
+### 1(b). Setuptools, pip and virtualenv
 >*Setuptools, pip and virtualenv are all tools that sit on top of Python, helping you manage your Python environment. Strictly speaking, you only really need virtualenv, but the easiest way to install virtualenv is by using pip, and the easiest way to get pip is by using setuptools.*
 
 1. To install **setuptools**, open a PowerShell with administrator privileges. To do this, right-click PowerShell in the start menu and click "Run as administrator". In the shell, run this command (not including the `>`):
@@ -71,17 +71,17 @@ To check that Python is installed correctly, open Windows PowerShell, type "`pyt
    > pip install virtualenv
    ```
 
-## 1(c). PostgreSQL
+### 1(c). PostgreSQL
 >*PostgreSQL is a database management system.*
 
 [**Follow this link** to the PostgreSQL downloads page](http://www.postgresql.org/download/windows/), then follow the link through to EnterpriseDB to download and install the latest version of PostgreSQL.
 
 <table><tr><td>Note: Once PostgreSQL is installed, the PostgreSQL service will run on your computer whenever you are using it. You might prefer to configure it so that it only runs when you want to run Tabbycat. To do this, open "Services" in your Control Panel on Windows, find the PostgreSQL service, and change its startup type to "Manual". This will tell it not to start whenever you log in. Then, if you want to run the server (so you can use Tabbycat), you can do so from "Services" by selecting the PostgreSQL service and clicking "Start the service".</td></tr></table>
 
-# 2. Get the source code
+## 2. Get the source code
 There are two ways to get the source code: by using Git, or by downloading a release zip file. If you can, we encourage you to use Git. It'll be easier to keep up to date with Tabbycat and to deploy to a Heroku installation later. However, Git can be confusing for first-timers, so if you just want to get going, the zip file will do fine.
 
-## Option 1: Clone the Git repository
+### Option 1: Clone the Git repository
 >*Git is a revision control system widely used in software development.*
 
 1. If you don't already have Git, [**follow this link**, and install GitHub for Windows](https://help.github.com/articles/set-up-git/).
@@ -91,12 +91,12 @@ There are two ways to get the source code: by using Git, or by downloading a rel
 
 <table><tr><td><i>Advanced users: Cloning from the command line works too. Also, if you have a GitHub account, you might like to fork the repository first, to give yourself a little more freedom.</td></tr></table>
 
-## Option 2: Download a release package
+### Option 2: Download a release package
 1. [**Follow this link** to our release packages page](https://github.com/czlee/tabbycat/releases).
 2. Download the latest zip file (or tar.gz if you prefer).
 3. Extract all files in it to a folder of your choice.
 
-# 3. Set up a new database
+## 3. Set up a new database
 1. Open the **pgAdmin** tool, which you installed as part of installing PostgreSQL. In the object browser on the left, double-click the server marked "(localhost:5432)". Log in using the password you set during installation.
 2. Right-click Login Roles, and click "New Login Role…"
    
@@ -117,7 +117,7 @@ There are two ways to get the source code: by using Git, or by downloading a rel
 
 <table><tr><td>Every instance of Tabbycat requires its own database. However, you can use the same login role for all (or some) of them. Just don't use the "postgres" role—it's a security risk to use this to run a website from this account.</td></tr></table>
 
-# 4. Install Tabbycat
+## 4. Install Tabbycat
 Almost there!
 
 1. Open a Windows PowerShell with administrative privileges (by right-clicking Windows PowerShell in the Start Menu and clicking "Run as administrator"). Then run this command (without the `>`):
