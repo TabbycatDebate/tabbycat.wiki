@@ -118,7 +118,7 @@ There are two ways to get the source code: by using Git, or by downloading a rel
 ## 4. Install Tabbycat
 Almost there!
 
-1. Open a Windows PowerShell with administrative privileges (by right-clicking Windows PowerShell in the Start Menu and clicking "Run as administrator". Then run this command (without the `>`):
+1. Open a Windows PowerShell with administrative privileges (by right-clicking Windows PowerShell in the Start Menu and clicking "Run as administrator"). Then run this command (without the `>`):
    ``` powershell
    > Set-ExecutionPolicy RemoteSigned`
    ```
