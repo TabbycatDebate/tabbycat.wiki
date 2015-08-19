@@ -124,7 +124,7 @@ Almost there!
    ```
    Read the warning message, then type `y` to confirm.
 
-   <table><tr><td>This step allows you to run the <code>activate</code> script in step 5. If you don't do this, you'll get a security error. The effect of this command is to loosen the security restrictions on PowerShell scripts on your computer. For more information on what this means, why it's necessary and what the consequences are, see the note (in the box) in the <a href="https://virtualenv.pypa.io/en/latest/userguide.html#activate-script">virtualenv documentation</a>.</td></tr></table>
+   <table><tr><td><p>This step allows you to run the <code>activate</code> script in step 5. If you don't do this, you'll get a security error. The effect of this command is to loosen the security restrictions on PowerShell scripts on your computer. For more information on what this means, why it's necessary and what the consequences are, see the note (in the box) in the <a href="https://virtualenv.pypa.io/en/latest/userguide.html#activate-script">virtualenv documentation</a>.</p><p>As of 18 August 2015, the <code>AllSigned</code> option described in the virtualenv guide did not work. Try it if you like, but if it doesn't work, use <code>RemoteSigned</code>. For more information, see <a href="https://github.com/pypa/virtualenv/issues/669">pypa/virtualenv#669</a>.</p></td></tr></table>
 
 2. Close the administrator Windows Powershell, and open a normal one.
 
