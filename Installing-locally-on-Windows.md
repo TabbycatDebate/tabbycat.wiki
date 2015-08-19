@@ -120,7 +120,7 @@ Almost there!
 
 1. Open a Windows PowerShell with administrative privileges (by right-clicking Windows PowerShell in the Start Menu and clicking "Run as administrator"). Then run this command (without the `>`):
    ``` powershell
-   > Set-ExecutionPolicy RemoteSigned`
+   > Set-ExecutionPolicy RemoteSigned
    ```
    Read the warning message, then type `y` to confirm.
 
