@@ -6,7 +6,9 @@ You need to be familiar with command-line interfaces to get through this comfort
 
 <table><tr><td><i>Advanced users: Tabbycat is a Django project, so can be installed in any manner that Django projects can normally be installed. For example, if you prefer some SQL system other than PostgreSQL, you can use it so long as it's Django-compatible. Just be aware that we might not have tried it.</i></td></tr></table>
 
-## 1. Install dependencies (Ubuntu)
+## 1. Install dependencies
+
+<table><tr><td><strong>These instructions are for Ubuntu.</strong> If you have another distribution of Linux, we trust you'll know how to navigate the package manager for your distribution to install the dependencies.</td></tr></table>
 
 ### 1(a). Python
 You probably already have Python installed. Check:
@@ -22,10 +24,10 @@ If you have pip installed, the [recommend way](https://virtualenv.pypa.io/en/lat
 $ pip install virtualenv
 ```
 
-If you don't have pip, you can install it using `sudo apt-get install python-pip`, then run the above command. If you don't want pip, you can also use `sudo apt-get install python-virtualenv`.
+If you don't have pip, you can install it using `sudo apt-get install python-pip`, then run the above command. If you don't want pip, you can also install virtualenv using `sudo apt-get install python-virtualenv`.
 
 ### 1(c). PostgreSQL
-**Linux users:** As per the [PostgreSQL installation instructions](http://www.postgresql.org/download/linux/ubuntu/),
+As per the [PostgreSQL installation instructions](http://www.postgresql.org/download/linux/ubuntu/),
 ``` bash
 $ sudo apt-get install postgresql-9.4
 ```
