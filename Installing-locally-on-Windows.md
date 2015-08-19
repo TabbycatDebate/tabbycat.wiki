@@ -76,6 +76,8 @@ To check that Python is installed correctly, open Windows PowerShell, type "`pyt
 
 [**Follow this link** to the PostgreSQL downloads page](http://www.postgresql.org/download/windows/), then follow the link through to EnterpriseDB to download and install the latest version of PostgreSQL.
 
+<table><tr><td>Note: Once PostgreSQL is installed, the PostgreSQL service will run on your computer whenever you are using it. You might prefer to configure it so that it only runs when you want to run Tabbycat. To do this, open "Services" in your Control Panel on Windows, find the PostgreSQL service, and change its startup type to "Manual". This will tell it not to start whenever you log in. Then, if you want to run the server (so you can use Tabbycat), you can do so from "Services" by selecting the PostgreSQL service and clicking "Start the service".</td></tr></table>
+
 ## 2. Get the source code
 There are two ways to get the source code: by using Git, or by downloading a release zip file. If you can, we encourage you to use Git. It'll be easier to keep up to date with Tabbycat and to deploy to a Heroku installation later. However, Git can be confusing for first-timers, so if you just want to get going, the zip file will do fine.
 
@@ -95,7 +97,7 @@ There are two ways to get the source code: by using Git, or by downloading a rel
 3. Extract all files in it to a folder of your choice.
 
 ## 3. Set up a new database
-1. Open the **pgAdmin** tool, which you installed as part of installing PostgreSQL. Log in using the password you set during installation.
+1. Open the **pgAdmin** tool, which you installed as part of installing PostgreSQL. In the object browser on the left, double-click the server marked "(localhost:5432)". Log in using the password you set during installation.
 2. Right-click Login Roles, and click "New Login Role…"
    
    ![Where to find the New Login Role command](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/installation/pgadmin-new-login-role-menu.png)
