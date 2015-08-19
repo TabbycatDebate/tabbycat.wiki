@@ -91,7 +91,7 @@ There are two ways to get the source code: by using Git, or by downloading a rel
 
 ### Option 2: Download a release package
 1. [**Follow this link** to our release packages page](https://github.com/czlee/tabbycat/releases).
-2. Download the latest .zip file (or .tar.gz if you prefer).
+2. Download the latest zip file (or tar.gz if you prefer).
 3. Extract all files in it to a folder of your choice.
 
 ## 3. Set up a new database
