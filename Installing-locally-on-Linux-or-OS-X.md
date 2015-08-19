@@ -4,19 +4,46 @@ Before you start, be sure to read our general information on [[local installatio
 
 You need to be familiar with command-line interfaces to get through this comfortably. While a background in the specific tools (Python, *etc.*) we use will make things easier for you, it's not necessary: we'll talk you through the rest. You just need to be prepared to bear with us. It'll take a while the first time, but it gets easier after that.
 
+Every line in the instructions that begins with `$` is a command that you need to run in a **Terminal**, but without the `$`: that sign is a convention used in instructions to make it clear that it is a command you need to run.
+
+Linux users: These instructions assume you have Ubuntu. If you're using any other Linux distribution, we'll assume you can figure out what you need to do.
+
 <table><tr><td><i>Advanced users: Tabbycat is a Django project, so can be installed in any manner that Django projects can normally be installed. For example, if you prefer some SQL system other than PostgreSQL, you can use it so long as it's Django-compatible. Just be aware that we might not have tried it.</i></td></tr></table>
 
-## Dependencies
+## 1. Install dependencies
 
 In order to use Tabbycat, you must have Python 2.7, pip, virtualenv, Git and PostgresQL already installed on your machine. See the following for install instructions:
 
 * [How to set up Git](https://help.github.com/articles/set-up-git) (all platforms)
 * [How to install Python, pip, and virtualenv on Linux](http://docs.python-guide.org/en/latest/starting/install/linux/)
 * [How to install Python, pip, and virtualenv on OS X](http://docs.python-guide.org/en/latest/starting/install/osx/)
-* [How to setup PostgreSQL on Linux](http://www.postgresql.org/download/macosx/)
+* [How to setup PostgreSQL on Linux](http://www.postgresql.org/download/linux/)
 * [How to setup PostgreSQL on OS X](http://marcinkubala.wordpress.com/2013/11/11/postgresql-on-os-x-mavericks/)
 
 <table><tr><td><strong>Note:</strong> Tabbycat requires Python 2.7, not 2.6 or any 3.x. We don't currently have plans to migrate to Python 3.</td></tr></table>
+
+### 1(a). Python
+You probably already have Python installed. Check:
+``` bash
+$ python --version
+Python 2.7.6
+```
+You must have Python 2.7 installed. For example, `2.7.6` and `2.7.10` are fine, but `2.6.9` and `3.4.3` are not. If you don't, run `sudo apt-get install python`, or [download Python 2.7.10 from the Python website](https://www.python.org/downloads/release/python-2710/).
+
+### 1(b). Virtualenv
+If you have pip installed, the recommend way is to use it to install virtualenv:
+``` bash
+$ pip install virtualenv
+```
+
+If you don't have pip, you can install it using `sudo apt-get install python-pip`, then run the above command. If you don't want pip, you can also use `sudo apt-get install python-virtualenv`.
+
+### 1(c). PostgreSQL
+**Linux users:** As per the [PostgreSQL installation instructions](http://www.postgresql.org/download/linux/ubuntu/),
+``` bash
+$ sudo apt-get install postgresql-9.4
+```
+
 
 ## Installing
 1. Install the dependencies above.
