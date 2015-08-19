@@ -2,7 +2,7 @@
 
 Tabbycat is a web-based system: it's designed to run as a web site. However, instead of installing it on a web server, you can install it on your computer, serving web pages to yourself. This is called a local installation.
 
-Then, when you open your browser, you can use Tabbycat like any other web site. The only difference is that this one is on *your* computer, not some computer in a data center in a far-away land.
+Then, when you open your browser, you can use Tabbycat like any other web site. The only difference is that this one is on *your* computer, not some computer in a data centre in a far-away land.
 
 In effect, you are getting your computer to behave like a web server. For this reason, the process is more complicated than what you're probably used to with most installations. Basically, there are more pieces to put together to get everything working.
 
