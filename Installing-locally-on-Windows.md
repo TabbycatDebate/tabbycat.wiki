@@ -106,7 +106,7 @@ There are two ways to get the source code: by using Git, or by downloading a rel
    ![Where to find the New Login Role command](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/installation/pgadmin-new-login-role-menu.png)
 
 3. Fill in the New Login Role box as follows (everything not listed below can be left as-is):
-   - In the **Properties** tab, in **Role Name**, choose a user account name.
+   - In the **Properties** tab, in **Role Name**, choose a user account name.<br />(If you really don't know what to pick, use "tabbycat".)
    - In the **Definition** tab, choose a **Password** and type it in **Password (again)**.
 
    Then click OK.
