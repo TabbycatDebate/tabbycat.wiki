@@ -50,7 +50,7 @@ $ git clone https://github.com/czlee/tabbycat.git
 
 ### Option 2: Download a release package
 1. [**Follow this link** to see our latest release is](https://github.com/czlee/tabbycat/releases).
-2. Replacing `0.7.1` with whatever the latest release number is (don't use the code name):
+2. Replacing `0.7.1` with whatever the latest version number is (not code name):
 
    ``` bash
    $ wget https://github.com/czlee/tabbycat/archive/v0.7.1.tar.gz
