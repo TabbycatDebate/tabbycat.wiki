@@ -102,7 +102,7 @@ There are two ways to get the source code: by using Git, or by downloading a rel
    
    ![Where to find the New Login Role command](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/installation/pgadmin-new-login-role-menu.png)
 
-<table><tr><td>You don't need to do steps 2 and 3 if this is your second installation. Every Tabbycat installation requires its own database, but they can use the same login role if you like.</td></tr></table>
+   <table><tr><td>You don't need to do steps 2 and 3 if this is your second installation. Every Tabbycat installation requires its own database, but they can use the same login role if you like.</td></tr></table>
 
 3. Fill in the New Login Role box as follows (everything not listed below can be left as-is):
    - In the **Properties** tab, in **Role Name**, choose a user account name.
