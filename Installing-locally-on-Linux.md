@@ -19,6 +19,8 @@ Python 2.7.6
 You must have Python 2.7 installed. For example, `2.7.6` and `2.7.10` are fine, but `2.6.9` and `3.4.3` are not. If you don't, run `sudo apt-get install python`, or [download Python 2.7.10 from the Python website](https://www.python.org/downloads/release/python-2710/).
 
 ### 1(b). Virtualenv
+> Virtualenv allows you to create separate, isolated virtual Python environments, each with their own packages installed.
+
 If you have pip installed, the [recommend way](https://virtualenv.pypa.io/en/latest/installation.html) is to use it to install virtualenv:
 ``` bash
 $ pip install virtualenv
@@ -27,6 +29,8 @@ $ pip install virtualenv
 If you don't have pip, you can install it using `sudo apt-get install python-pip`, then run the above command. If you don't want pip, you can also install virtualenv using `sudo apt-get install python-virtualenv`.
 
 ### 1(c). PostgreSQL
+> PostgreSQL is a database management system.
+
 As per the [PostgreSQL installation instructions](http://www.postgresql.org/download/linux/ubuntu/),
 ``` bash
 $ sudo apt-get install postgresql-9.4
