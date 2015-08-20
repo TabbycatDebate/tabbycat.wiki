@@ -53,8 +53,8 @@ $ git clone https://github.com/czlee/tabbycat.git
 2. Replacing `0.7.1` with whatever the latest release number is (don't use the code name):
 
    ``` bash
-   $ wget https://github.com/czlee/tabbycat/archive/0.7.1.tar.gz
-   $ tar xf 0.7.1.tar.gz
+   $ wget https://github.com/czlee/tabbycat/archive/v0.7.1.tar.gz
+   $ tar xf v0.7.1.tar.gz
    $ cd tabbycat-0.7.1
    ```
 
