@@ -7,6 +7,7 @@ You need to be familiar with command-line interfaces to get through this comfort
 <table><tr><td><i>Advanced users: Tabbycat is a Django project, so can be installed in any manner that Django projects can normally be installed. For example, if you prefer some SQL system other than PostgreSQL, you can use it so long as it's Django-compatible. Just be aware that we might not have tried it.</i></td></tr></table>
 
 ## 1. Install dependencies
+First, you need to install all of the software on which Tabbycat depends, if you don't already have it installed.
 
 <table><tr><td><strong>These instructions are for Ubuntu.</strong> If you have another distribution of Linux, we trust you'll know how to navigate the package manager for your distribution to install the dependencies.</td></tr></table>
 
@@ -35,3 +36,28 @@ As per the [PostgreSQL installation instructions](http://www.postgresql.org/down
 ``` bash
 $ sudo apt-get install postgresql-9.4
 ```
+
+## 2. Get the source code
+
+There are two ways to get the source code: by using Git, or by downloading a release zip file. We encourage you to use Git. It'll be easier to keep up to date with Tabbycat and to deploy to a Heroku installation later. However, Git can be confusing for first-timers, so if you just want to get going, the tar.gz file will do fine.
+
+### Option 1: Clone the Git repository
+``` bash
+$ git clone https://github.com/czlee/tabbycat.git
+```
+
+<table><tr><td><i>If you have a GitHub account, you might like to fork the repository first, to give yourself a little more freedom.</i></td></tr></table>
+
+### Option 2: Download a release package
+1. [**Follow this link** to see our latest release is](https://github.com/czlee/tabbycat/releases).
+2. Replacing `0.7.1` with whatever the latest release number is (don't use the code name):
+
+   ``` bash
+   $ wget https://github.com/czlee/tabbycat/archive/0.7.1.tar.gz
+   $ tar xf 0.7.1.tar.gz
+   $ cd tabbycat-0.7.1
+   ```
+
+## 3. Set up a new database
+
+## 4. Install Tabbycat
