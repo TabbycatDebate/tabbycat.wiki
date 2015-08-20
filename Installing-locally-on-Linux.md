@@ -61,7 +61,7 @@ $ git clone https://github.com/czlee/tabbycat.git
 ## 3. Set up a new database
 <table><tr><td>You can skip step 1 if this is not your first installation. Every Tabbycat installation requires its own database, but they can use the same login role if you like.</td></tr></table>
 
-1. Create a new user account with create database privileges, replacing myusername with whatever name you prefer. If you don't know what username to pick, use `tabbycat`.
+1. Create a new user account with create database privileges, replacing `myusername` with whatever name you prefer. If you don't know what username to pick, use `tabbycat`.
    ``` bash
    sudo -u postgres createuser myusername --createdb
    ```
