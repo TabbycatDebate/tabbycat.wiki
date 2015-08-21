@@ -12,6 +12,7 @@ Before you start, be sure to read our general information on [[local installatio
   * [Option 2: Download a release package](#option-2-download-a-release-package)
 * [3. Set up a new database](#3-set-up-a-new-database)
 * [4. Install Tabbycat](#4-install-tabbycat)
+* [Starting up an existing Tabbycat instance](#starting-up-an-existing-tabbycat-instance)
 
 ## Requisite technical background
 
