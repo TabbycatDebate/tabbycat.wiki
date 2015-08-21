@@ -67,7 +67,7 @@ $ git clone https://github.com/czlee/tabbycat.git
    $ sudo -u postgres createuser myusername --pwprompt
    ```
 
-   <table><tr><td>If you'll be running multiple instances of Tabbycat, developing, or diving into the database yourself, you might find it convenient to set up client authentication so that you don't need to do all manual operations (like creating and dropping database) from <code>sudo -u postgres</code>. See the <a href="http://www.postgresql.org/docs/9.4/static/client-authentication.html">PostgreSQL documentation on client authentication</a> for more information. For example, you could add a <code>local myusername md5</code> line to the <code>pg_hba.conf</code> file, or you could define a mapping in <code>pg_ident.conf</code> and use the <code>map=</code> option in the <code>local all all</code> line.</td></tr></table>
+   <table><tr><td>If you'll be running multiple instances of Tabbycat, developing, or diving into the database yourself, you might find it convenient to set up client authentication so that you don't need to do all manual operations (like creating and dropping database) from <code>sudo -u postgres</code>. See the <a href="http://www.postgresql.org/docs/9.4/static/client-authentication.html">PostgreSQL documentation on client authentication</a> for more information. For example, you could add a <code>local all myusername md5</code> line to the <code>pg_hba.conf</code> file, or you could define a mapping in <code>pg_ident.conf</code> and append the <code>map=</code> option to the <code>local all all peer</code> line.</td></tr></table>
 
 2. Create a new database, replacing `mydatabasename` with whatever name you prefer, probably the name of the tournament you're running.
    ``` bash
