@@ -41,6 +41,8 @@ To check that Python is installed correctly, open Windows PowerShell, type "`pyt
 
 ![PowerShell window with Python installed](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/installation/python-windows-installed.png)
 
+(To exit Python, type `exit()` then press Enter.)
+
 **If you already have Python**, great! There are some things you should double-check about your installation:
 * You must have Python 2.7. No other versions of Python are supported.
 * Your installation directory must not have any spaces in it. The default install directory is `C:\Python27`, so yours is probably there. But it's not allowed to be in, for example, `C:\Program Files\Python27`.
