@@ -1,6 +1,6 @@
 When running Tabbycat on the internet, we set it up on [Heroku](http://www.heroku.com/). The project is set up to be good to go on Heroku, and it works well for us, so if you'd like to run it online, we recommend that you do the same. Naturally, this requires you to have a Heroku account.
 
-If you're just trying Tabbycat out for the first time or don't need internet accessibility, you might consider installing locally ([[Linux, OS X|installing locally on Linux or OS X]], [[Windows|installing locally on Windows]]).
+If you're just trying Tabbycat out for the first time or don't need internet accessibility, you might consider installing locally ([[Linux|installing locally on Linux]], [[OS X|installing locally on OS X]], [[Windows|installing locally on Windows]]).
 
 ## Requisite technical background
 
@@ -9,7 +9,7 @@ You need to have at least a passing familiarity with command-line interfaces to 
 <table><tr><td><i>Advanced users: Tabbycat is a Django project. As such, it can be installed on any web platform that supports Django, using any SQL system that Django supports. If you have some other means of running Django projects, there's no reason known to us why it wouldn't work, though of course different platforms may require different file structures.</i></td></tr></table>
 
 ## Installation instructions
-This isn't necessarily the only way to install Tabbycat, it's just a way that we know works. (If you're familiar with Heroku and Git, then we trust you'll know what you're doing.) We've tested it successfully on Windows, Linux and Mac OS.
+We've tested these instructions successfully on Windows, Linux and Mac OS.
 
 #### 1. Install Heroku Toolbelt
 If you don't already have it, go to https://toolbelt.heroku.com/ and install Heroku Toolbelt.
@@ -26,6 +26,11 @@ Then navigate to your new directory:
 $ cd tabbycat
 ```
 <table><tr><td>If this is your second time creating a Tabbycat instance on Heroku from this computer, you don't need to clone the repository a second time. Just run <code>git pull</code> to update the code to the latest version, and press ahead to step 3: Deploy to Heroku.</td></tr></table>
+
+#### Windows users: Install Python
+If you're using Windows, you need to install Python first. Follow the instructions in (only!) part 1(a) of [our Windows instructions](https://github.com/czlee/tabbycat/wiki/Installing-locally-on-Windows#1a-python) to do so. Unlike with local installations (which require Python 2.7), you can install the latest Python 3 if you wish. The only script we'll be running is `deploy_heroku.py`, which is compatible with both Python 2 and Python 3.
+
+(If you're on Linux or OS X, you probably already have Python installed.)
 
 #### 3. Deploy to Heroku
 Now, run the script to deploy the app to Heroku. Replace `<yourappname>` with your preferred URL. Your website will be at *&lt;yourappname&gt;.herokuapp.com*.
