@@ -138,7 +138,7 @@ Almost there!
    > Set-Location C:\Users\myusername\Documents\GitHub\tabbycat
    ```
 
-2. Copy `local_settings.example` to `local_settings.py`. (You can do this in File Explorer.) Find this part, and fill it out as indicated:
+2. Make a copy of **local_settings.example** and rename it to **local_settings.py**. (You can do this in File Explorer.) Open your new local_settings.py. Find this part, and fill it out as indicated:
    ``` python
    DATABASES           = {
        'default': {
