@@ -97,7 +97,7 @@ Almost there!
    $ cd path/to/my/tabbycat
    ```
 
-2. Copy of **local_settings.example** to **local_settings.py**. Find this part in your new local_settings.py, and fill in the blanks as indicated:
+2. Copy **local_settings.example** to **local_settings.py**. Find this part in your new local_settings.py, and fill in the blanks as indicated:
    ``` python
    DATABASES           = {
        'default': {
