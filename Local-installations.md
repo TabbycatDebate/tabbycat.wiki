@@ -15,6 +15,8 @@ You should use a local installation if:
 
 In most cases, you'll want to run Tabbycat on an internet-accessible site. Have a look at [[installing on Heroku]] to see how.
 
+If you're trying out Tabbycat for the first time and just want to see it in action, it's probably easier overall to create a Heroku account and install it on Heroku. But if you're happy to install all the dependencies or want to get more visibility into what's going on, a local installation is also a great way to try it out.
+
 ## Okay, so how do I do it?
 Instructions are here:
 * [[Installing locally on Linux]]
