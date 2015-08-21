@@ -1,7 +1,6 @@
 Before you start, be sure to read our general information on [[local installations]] to help you understand what's going on.
 
-Table of Contents
-=================
+## Table of Contents
 
 * [Requisite technical background](#requisite-technical-background)
 * [1. Install dependencies](#1-install-dependencies)
