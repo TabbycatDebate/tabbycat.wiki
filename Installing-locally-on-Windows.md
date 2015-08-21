@@ -205,7 +205,7 @@ Almost there!
 
 8. Open your browser and go to the URL printed above. (In the above example, it's http://127.0.0.1:8000/.) It should look something like this (except with your URL):
 
-   ![Bare Tabbycat installation](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/tabbycat-bare.png)
+   ![Bare Tabbycat installation](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/tabbycat-bare-windows.png)
 
    If it does, great! You've successfully installed Tabbycat.
 
