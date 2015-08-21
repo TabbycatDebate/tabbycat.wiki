@@ -17,7 +17,8 @@ In most cases, you'll want to run Tabbycat on an internet-accessible site. Have 
 
 ## Okay, so how do I do it?
 Instructions are here:
-* [[Installing locally on Linux or OS X]]
+* [[Installing locally on Linux]]
+* [[Installing locally on OS X]]
 * [[Installing locally on Windows]]
 
 Note: If you're expecting not to have reliable internet access, be sure to have fully installed Tabbycat *before* you get to your tournament.
