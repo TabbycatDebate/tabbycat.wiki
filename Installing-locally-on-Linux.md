@@ -82,30 +82,44 @@ Almost there!
    $ cd path/to/my/tabbycat
    ```
 
-2. Start a new virtual environment. We suggest the name `venv`, though it can be any name you like.
+2. Copy of **local_settings.example** to **local_settings.py**. Find this part in your new local_settings.py, and fill in the blanks as indicated:
+   ``` python
+   DATABASES           = {
+       'default': {
+           'ENGINE'  : 'django.db.backends.postgresql_psycopg2',
+           'NAME'    : '',    # put your PostgreSQL database's name in here
+           'USER'    : '',    # put your PostgreSQL login role's user name in here
+           'PASSWORD': '',    # put your PostgreSQL login role's password in here
+           'HOST':     'localhost',
+           'PORT':     '5432',
+       }
+   }
+   ```
+
+3. Start a new virtual environment. We suggest the name `venv`, though it can be any name you like.
    ``` bash
    $ virtualenv venv
    ```
 
-3. Run the `activate` script. This puts you "into" the virtual environment.
+4. Run the `activate` script. This puts you "into" the virtual environment.
    ``` bash
    $ source venv/bin/activate
    ```
 
-4. Install Tabbycat's requirements into your virtual environment
+5. Install Tabbycat's requirements into your virtual environment
    ``` bash
    $ pip install --upgrade pip
    $ pip install -r requirements_common.txt
    ```
 
-5. Initialize the database and create a user account for yourself.
+6. Initialize the database and create a user account for yourself.
    ``` bash
    $ dj makemigrations debate
    $ dj migrate
    $ dj createsuperuser
    ```
 
-6. Start Tabbycat!
+7. Start Tabbycat!
    ``` bash
    $ dj runserver
    ```
@@ -121,10 +135,18 @@ Almost there!
    Quit the server with CONTROL-C.
    ```
 
-7. Open your browser and go to the URL printed above. (In the above example, it's http://127.0.0.1:8000/.) It should look something like this:
+8. Open your browser and go to the URL printed above. (In the above example, it's http://127.0.0.1:8000/.) It should look something like this:
 
    ![Bare Tabbycat installation](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/tabbycat-bare-linux.png)
 
    If it does, great! You've successfully installed Tabbycat.
 
 Naturally, your database is currently empty, so proceed to **[[importing initial data]]**.
+
+## Starting up an existing Tabbycat instance
+To start your Tabbycat instance up again next time you use your computer:
+``` bash
+$ cd path/to/my/tabbycat
+$ source venv/bin/activate
+$ dj runserver
+```
