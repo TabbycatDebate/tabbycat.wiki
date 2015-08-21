@@ -13,9 +13,7 @@ Every line in the instructions that begins with `$` is a command that you need t
 In order to use Tabbycat, you must have Python 2.7, pip, virtualenv, Git and PostgresQL already installed on your machine. See the following for install instructions:
 
 * [How to set up Git](https://help.github.com/articles/set-up-git) (all platforms)
-* [How to install Python, pip, and virtualenv on Linux](http://docs.python-guide.org/en/latest/starting/install/linux/)
 * [How to install Python, pip, and virtualenv on OS X](http://docs.python-guide.org/en/latest/starting/install/osx/)
-* [How to setup PostgreSQL on Linux](http://www.postgresql.org/download/linux/)
 * [How to setup PostgreSQL on OS X](http://marcinkubala.wordpress.com/2013/11/11/postgresql-on-os-x-mavericks/)
 
 <table><tr><td><strong>Note:</strong> Tabbycat requires Python 2.7, not 2.6 or any 3.x. We don't currently have plans to migrate to Python 3.</td></tr></table>
