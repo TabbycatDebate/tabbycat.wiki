@@ -59,13 +59,72 @@ $ git clone https://github.com/czlee/tabbycat.git
    ```
 
 ## 3. Set up a new database
+
 <table><tr><td>You can skip step 1 if this is not your first installation. Every Tabbycat installation requires its own database, but they can use the same login role if you like.</td></tr></table>
 
-1. Create a new user account with create database privileges, replacing `myusername` with whatever name you prefer. If you don't know what username to pick, use `tabbycat`.
+1. Create a new user account with a password, replacing `myusername` with whatever name you prefer. If you don't know what username to pick, use `tabbycat`.
    ``` bash
-   sudo -u postgres createuser myusername --createdb
+   $ sudo -u postgres createuser myusername --pwprompt
    ```
 
-2. 
+   <table><tr><td>If you'll be running multiple instances of Tabbycat, developing, or diving into the database yourself, you might find it convenient to set up client authentication so that you don't need to do all manual operations (like creating and dropping database) from <code>sudo -u postgres</code>. See the <a href="http://www.postgresql.org/docs/9.4/static/client-authentication.html">PostgreSQL documentation on client authentication</a> for more information. For example, you could add a <code>local myusername md5</code> line to the <code>pg_hba.conf</code> file, or you could define a mapping in <code>pg_ident.conf</code> and use the <code>map=</code> option in the <code>local all all</code> line.</td></tr></table>
+
+2. Create a new database, replacing `mydatabasename` with whatever name you prefer, probably the name of the tournament you're running.
+   ``` bash
+   $ sudo -u postgres createdb mydatabasename --owner myusername
+   ```
 
 ## 4. Install Tabbycat
+Almost there!
+
+1. Navigate to your Tabbycat directory.
+   ``` bash
+   $ cd path/to/my/tabbycat
+   ```
+
+2. Start a new virtual environment. We suggest the name `venv`, though it can be any name you like.
+   ``` bash
+   $ virtualenv venv
+   ```
+
+3. Run the `activate` script. This puts you "into" the virtual environment.
+   ``` bash
+   $ source venv/bin/activate
+   ```
+
+4. Install Tabbycat's requirements into your virtual environment
+   ``` bash
+   $ pip install --upgrade pip
+   $ pip install -r requirements_common.txt
+   ```
+
+5. Initialize the database and create a user account for yourself.
+   ``` bash
+   $ dj makemigrations debate
+   $ dj migrate
+   $ dj createsuperuser
+   ```
+
+6. Start Tabbycat!
+   ``` bash
+   $ dj runserver
+   ```
+
+   It should show something like this:
+   ```
+   Performing system checks...
+
+   System check identified no issues (0 silenced).
+   August 21, 2015 - 10:40:42
+   Django version 1.8.2, using settings 'settings'
+   Starting development server at http://127.0.0.1:8000/
+   Quit the server with CONTROL-C.
+   ```
+
+7. Open your browser and go to the URL printed above. (In the above example, it's http://127.0.0.1:8000/.) It should look something like this:
+
+   ![Bare Tabbycat installation](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/tabbycat-bare-linux.png)
+
+   If it does, great! You've successfully installed Tabbycat.
+
+Naturally, your database is currently empty, so proceed to **[[importing initial data]]**.
