@@ -1,5 +1,20 @@
 Before you start, be sure to read our general information on [[local installations]] to help you understand what's going on.
 
+Table of Contents
+=================
+
+* [Requisite technical knowledge](#requisite-technical-knowledge)
+* [1. Install dependencies](#1-install-dependencies)
+  * [1(a). Python](#1a-python)
+  * [1(b). Virtualenv](#1b-virtualenv)
+  * [1(c). PostgreSQL](#1c-postgresql)
+* [2. Get the source code](#2-get-the-source-code)
+  * [Option 1: Clone the Git repository](#option-1-clone-the-git-repository)
+  * [Option 2: Download a release package](#option-2-download-a-release-package)
+* [3. Set up a new database](#3-set-up-a-new-database)
+* [4. Install Tabbycat](#4-install-tabbycat)
+* [Starting up an existing Tabbycat instance](#starting-up-an-existing-tabbycat-instance)
+
 ## Requisite technical knowledge
 
 You need to be familiar with command-line interfaces to get through this comfortably. While a background in the specific tools (Python, *etc.*) we use will make things easier for you, it's not necessary: we'll talk you through the rest.
