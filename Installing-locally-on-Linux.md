@@ -3,7 +3,7 @@ Before you start, be sure to read our general information on [[local installatio
 Table of Contents
 =================
 
-* [Requisite technical knowledge](#requisite-technical-knowledge)
+* [Requisite technical background](#requisite-technical-background)
 * [1. Install dependencies](#1-install-dependencies)
   * [1(a). Python](#1a-python)
   * [1(b). Virtualenv](#1b-virtualenv)
@@ -15,7 +15,7 @@ Table of Contents
 * [4. Install Tabbycat](#4-install-tabbycat)
 * [Starting up an existing Tabbycat instance](#starting-up-an-existing-tabbycat-instance)
 
-## Requisite technical knowledge
+## Requisite technical background
 
 You need to be familiar with command-line interfaces to get through this comfortably. While a background in the specific tools (Python, *etc.*) we use will make things easier for you, it's not necessary: we'll talk you through the rest.
 
