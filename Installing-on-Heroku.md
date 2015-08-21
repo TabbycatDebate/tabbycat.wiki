@@ -28,7 +28,7 @@ $ cd tabbycat
 <table><tr><td>If this is your second time creating a Tabbycat instance on Heroku from this computer, you don't need to clone the repository a second time. Just run <code>git pull</code> to update the code to the latest version, and press ahead to step 3: Deploy to Heroku.</td></tr></table>
 
 #### Windows users: Install Python
-If you're using Windows, you need to install Python first. Follow the instructions in (only!) part 1(a) of [our Windows instructions](https://github.com/czlee/tabbycat/wiki/Installing-locally-on-Windows#1a-python) to do so. Unlike with local installations (which require Python 2.7), you can install the latest Python 3 if you wish. The only script we'll be running is `deploy_heroku.py`, which is compatible with both Python 2 and Python 3.
+If you're using Windows, you need to install Python. Follow the instructions in (only!) part 1(a) of [our Windows instructions](https://github.com/czlee/tabbycat/wiki/Installing-locally-on-Windows#1a-python) to do so. Unlike with local installations (which require Python 2.7), you can install the latest Python 3 if you wish. The only script we'll be running is `deploy_heroku.py`, which is compatible with both Python 2 and Python 3.
 
 (If you're on Linux or OS X, you probably already have Python installed.)
 
