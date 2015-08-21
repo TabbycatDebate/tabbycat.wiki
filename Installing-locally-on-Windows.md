@@ -57,7 +57,7 @@ To check that Python is installed correctly, open Windows PowerShell, type "`pyt
 
    For alternatives, see [this page](https://pypi.python.org/pypi/setuptools) for more information.
 
-   (You can do the rest in a normal PowerShell, without administrator privileges.)
+   (You can do steps 2 and 3 in a normal PowerShell, without administrator privileges, but step 4 will need administrator privileges again so it won't hurt to stay in this shell.)
 
 2. To install **pip**, run
 
@@ -70,6 +70,14 @@ To check that Python is installed correctly, open Windows PowerShell, type "`pyt
    ``` powershell
    > pip install virtualenv
    ```
+
+4. We need to relax a security setting in order to allow `virtualenv` to work. In a PowerShell with administrator privileges, run
+   ``` powershell
+   > Set-ExecutionPolicy RemoteSigned
+   ```
+   Read the warning message, then type `y` to confirm.
+
+   <table><tr><td><p>This allows you to run the <code>activate</code> script in step 4 of part 4 below. If you don't do this, you'll get a security error. The effect of this command is to loosen the security restrictions on PowerShell scripts on your computer. For more information on what this means, why it's necessary and what the consequences are, see the note (in the box) in the <a href="https://virtualenv.pypa.io/en/latest/userguide.html#activate-script">virtualenv documentation</a>.</p><p>As of 18 August 2015, the <code>AllSigned</code> option described in the virtualenv guide did not work. Try it if you like, but if it doesn't work, use <code>RemoteSigned</code>. For more information, see <a href="https://github.com/pypa/virtualenv/issues/669">pypa/virtualenv#669</a>.</p></td></tr></table>
 
 ### 1(c). PostgreSQL
 >*PostgreSQL is a database management system.*
@@ -109,7 +117,8 @@ There are two ways to get the source code: by using Git, or by downloading a rel
    - In the **Properties** tab, in **Role Name**, choose a user account name.<br />(If you really don't know what to pick, use "tabbycat".)
    - In the **Definition** tab, choose a **Password** and type it in **Password (again)**.
 
-   Then click OK.
+   Then click OK. (Remember this user name and password, you'll need it later.)
+
 4. Right-click Databases, and click "New Database…"
   
    ![Where to find the New Database command](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/installation/pgadmin-new-database-menu.png)
@@ -117,37 +126,41 @@ There are two ways to get the source code: by using Git, or by downloading a rel
    - In the **Properties** tab, in **Name**, choose a database name (with no spaces in it).
    - In the **Properties** tab, in **Owner**, type the name of the login role you just created.
 
-   Then click OK.
+   Then click OK. (Remember the database name, you'll need it later.)
 
 ## 4. Install Tabbycat
 Almost there!
 
-1. Open a Windows PowerShell with administrative privileges (by right-clicking Windows PowerShell in the Start Menu and clicking "Run as administrator"). Then run this command (without the `>`):
-   ``` powershell
-   > Set-ExecutionPolicy RemoteSigned
-   ```
-   Read the warning message, then type `y` to confirm.
-
-   <table><tr><td><p>This step allows you to run the <code>activate</code> script in step 5. If you don't do this, you'll get a security error. The effect of this command is to loosen the security restrictions on PowerShell scripts on your computer. For more information on what this means, why it's necessary and what the consequences are, see the note (in the box) in the <a href="https://virtualenv.pypa.io/en/latest/userguide.html#activate-script">virtualenv documentation</a>.</p><p>As of 18 August 2015, the <code>AllSigned</code> option described in the virtualenv guide did not work. Try it if you like, but if it doesn't work, use <code>RemoteSigned</code>. For more information, see <a href="https://github.com/pypa/virtualenv/issues/669">pypa/virtualenv#669</a>.</p></td></tr></table>
-
-2. Close the administrator Windows Powershell, and open a normal one.
-
-3. In your normal PowerShell, navigate to the folder where you cloned/extracted Tabbycat. For example, if you installed it in `C:\Users\myusername\Documents\GitHub\tabbycat`, then run
+1. Open a Windows PowerShell (no administrative privileges required). Navigate to the folder where you cloned/extracted Tabbycat. For example, if you installed it in `C:\Users\myusername\Documents\GitHub\tabbycat`, then run
    ``` powershell
    > Set-Location C:\Users\myusername\Documents\GitHub\tabbycat
    ```
 
-4. Start a new virtual environment. We suggest the name `venv`, though it can be any name you like.
+2. Copy `local_settings.example` to `local_settings.py`. (You can do this in File Explorer.) Find this part, and fill it out as indicated:
+   ``` python
+   DATABASES           = {
+       'default': {
+           'ENGINE'  : 'django.db.backends.postgresql_psycopg2',
+           'NAME'    : '',    # put your PostgreSQL database's name in here
+           'USER'    : '',    # put your PostgreSQL login role's user name in here
+           'PASSWORD': '',    # put your PostgreSQL login role's password in here
+           'HOST':     'localhost',
+           'PORT':     '5432',
+       }
+   }
+   ```
+
+3. Start a new virtual environment. We suggest the name `venv`, though it can be any name you like.
    ``` powershell
    > virtualenv venv
    ```
 
-5. Run the `activate` script. This puts you "into" the virtual environment.
+4. Run the `activate` script. This puts you "into" the virtual environment.
    ``` powershell
    > .\venv\Scripts\activate
    ```
 
-6. Install Tabbycat's requirements.
+5. Install Tabbycat's requirements.
 
    If you installed **32-bit Python**:
    ```
@@ -165,14 +178,14 @@ Almost there!
    <table><tr><td><i>Note: Because you're on Windows, the <code>psycopg2</code> package won't work. There is a good Windows version called <a href="http://www.stickpeople.com/projects/python/win-psycopg/">win-psycopg</a>, which we'll use instead. The purpose of the second line above is to install it, and therefore stop the third line—which installs everything—from trying to install the Unix version.</i></td></tr></table>
    <table><tr><td>You might be wondering: I thought I already installed the requirements. Why am I installing more? And the answer is: Before, you were installing the requirements to create a Python virtual environment for Tabbycat to live in. Now, you're <em>in</em> the virtual environment, and you're installing everything required for <em>Tabbycat</em> to operate.</td></tr></table>
 
-7. Initialize the database and create a user account for yourself.
+6. Initialize the database and create a user account for yourself.
    ```
    > dj makemigrations debate
    > dj migrate
    > dj createsuperuser
    ```
 
-8. Start Tabbycat!
+7. Start Tabbycat!
    ```
    > dj runserver
    ```
@@ -188,10 +201,18 @@ Almost there!
    Quit the server with CTRL-BREAK.
    ```
 
-9. Open your browser and go to the URL printed above. (In the above example, it's http://127.0.0.1:8000/.) It should look something like this (except with your URL):
+8. Open your browser and go to the URL printed above. (In the above example, it's http://127.0.0.1:8000/.) It should look something like this (except with your URL):
 
    ![Bare Tabbycat installation](https://raw.githubusercontent.com/wiki/czlee/tabbycat/images/tabbycat-bare.png)
 
    If it does, great! You've successfully installed Tabbycat.
 
 Naturally, your database is currently empty, so proceed to **[[importing initial data]]**.
+
+## Starting up an existing Tabbycat instance
+To start your Tabbycat instance up again next time you use your computer, open a PowerShell and:
+``` powershell
+> Set-Location C:\Users\myusername\Documents\GitHub\tabbycat # or wherever your installation is
+> .\venv\Scripts\activate
+> dj runserver
+```
