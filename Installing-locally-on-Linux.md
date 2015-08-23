@@ -36,7 +36,7 @@ You must have Python 2.7 installed. For example, `2.7.6` and `2.7.10` are fine, 
 ### 1(b). Virtualenv
 > *Virtualenv allows you to create separate, isolated virtual Python environments, each with their own packages installed.*
 
-If you have pip installed, the [recommend way](https://virtualenv.pypa.io/en/latest/installation.html) is to use it to install virtualenv:
+If you have pip installed, the [recommended way](https://virtualenv.pypa.io/en/latest/installation.html) is to use it to install virtualenv:
 ``` bash
 $ pip install virtualenv
 ```
