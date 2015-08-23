@@ -60,6 +60,8 @@ There are two ways to get the source code: by using Git, or by downloading a rel
 $ git clone https://github.com/czlee/tabbycat.git
 ```
 
+If you don't have Git, install it first using `sudo apt-get install git`.
+
 <table><tr><td><i>If you have a GitHub account, you might like to fork the repository first, to give yourself a little more freedom.</i></td></tr></table>
 
 ### Option 2: Download a release package
