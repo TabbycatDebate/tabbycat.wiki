@@ -100,7 +100,7 @@ Almost there!
 
 2. Copy **local_settings.example** to **local_settings.py**. Find this part in your new local_settings.py, and fill in the blanks as indicated:
    ``` python
-   DATABASES           = {
+   DATABASES = {
        'default': {
            'ENGINE'  : 'django.db.backends.postgresql_psycopg2',
            'NAME'    : '',  # put your PostgreSQL database's name in here
